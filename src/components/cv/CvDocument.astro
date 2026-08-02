@@ -11,14 +11,14 @@ interface Props {
 const { data } = Astro.props;
 
 const sectionTitle =
-  "mb-3 border-b border-slate-300 pb-1 text-xs font-bold uppercase tracking-[0.2em] text-slate-500";
+  "cv-title mb-3 border-b border-slate-300 pb-1 text-xs font-bold uppercase tracking-[0.2em] text-slate-500";
 ---
 
 <article
   class="mx-auto w-full max-w-4xl overflow-hidden bg-white shadow-xl ring-1 ring-slate-900/10 sm:rounded-xl print:max-w-none print:rounded-none print:shadow-none print:ring-0"
 >
   <header
-    class="bg-slate-900 px-8 py-10 text-white print:border-b-2 print:border-slate-300 print:bg-white print:px-0 print:pb-6 print:pt-0 print:text-slate-900"
+    class="bg-slate-900 px-8 py-10 text-white print:border-b-2 print:border-slate-300 print:bg-white print:px-0 print:pb-4 print:pt-0 print:text-slate-900"
   >
     <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
       {data.header.name}
@@ -29,21 +29,21 @@ const sectionTitle =
       {data.header.role}
     </p>
     <p
-      class="mt-4 max-w-3xl text-sm leading-relaxed text-slate-300 print:text-slate-700"
+      class="mt-4 max-w-3xl text-sm leading-relaxed text-slate-300 print:mt-3 print:leading-normal print:text-slate-700"
     >
       {data.header.summary}
     </p>
   </header>
 
   <div
-    class="grid print:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]"
+    class="grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] print:block"
   >
     <aside
-      class="border-b border-slate-200 bg-slate-50 px-8 py-8 md:border-b-0 md:border-r print:border-b-0 print:border-r print:border-slate-200 print:bg-white print:py-6 print:pl-0 print:pr-6"
+      class="border-b border-slate-200 bg-slate-50 px-8 py-8 md:border-b-0 md:border-r print:border-b print:border-r-0 print:border-slate-200 print:bg-white print:px-0 print:py-4"
     >
       <section class="cv-block">
         <h2 class={sectionTitle}>{data.sections.contact}</h2>
-        <ul class="space-y-2 text-sm text-slate-700">
+        <ul class="space-y-2 text-sm text-slate-700 print:flex print:flex-wrap print:gap-x-4 print:gap-y-1 print:space-y-0">
           <li class="flex items-center gap-2">
             <MailIcon class="size-4 shrink-0 text-slate-500" />
             <a
@@ -86,12 +86,12 @@ const sectionTitle =
         </ul>
       </section>
 
-      <section class="cv-block mt-8">
+      <section class="cv-block mt-8 print:mt-4">
         <h2 class={sectionTitle}>{data.sections.skills}</h2>
-        <div class="space-y-4">
+        <div class="space-y-4 print:grid print:grid-cols-2 print:gap-x-6 print:gap-y-2 print:space-y-0">
           {
             data.skillGroups.map((group) => (
-              <div>
+              <div class="print:break-inside-avoid">
                 <h3 class="text-sm font-semibold text-slate-800">
                   {group.title}
                 </h3>
@@ -109,10 +109,10 @@ const sectionTitle =
       </section>
     </aside>
 
-    <div class="px-8 py-8 print:py-6 print:pl-6 print:pr-0">
+    <div class="px-8 py-8 print:px-0 print:py-0 print:pt-5">
       <section class="cv-block">
         <h2 class={sectionTitle}>{data.sections.experience}</h2>
-        <div class="space-y-6">
+        <div class="space-y-6 print:space-y-4">
           {
             data.experience.map((job) => (
               <div class="cv-entry">
@@ -146,7 +146,7 @@ const sectionTitle =
         </div>
       </section>
 
-      <section class="cv-block mt-8">
+      <section class="cv-block mt-8 print:mt-6">
         <h2 class={sectionTitle}>{data.sections.education}</h2>
         <div class="space-y-4">
           {

@@ -68,12 +68,16 @@ const { description, title } = Astro.props;
       }
 
       #header-nav {
-        animation: blur linear both 0.5s;
+        animation: nav-blur-light linear both 0.5s;
         animation-timeline: scroll();
         animation-range: 0 500px;
       }
 
-      @keyframes blur {
+      html.dark #header-nav {
+        animation-name: nav-blur-dark;
+      }
+
+      @keyframes nav-blur-light {
         to {
           backdrop-filter: blur(18px);
           border-width: 1px;
@@ -88,26 +92,24 @@ const { description, title } = Astro.props;
         }
       }
 
-      @media (prefers-color-scheme: dark) {
-        @keyframes blur {
-          from {
-            border: 0px;
-          }
-          to {
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
-            background: rgba(15, 23, 42, 0.72);
-            backdrop-filter: blur(20px);
-            border-width: 1px;
-            border-color: rgba(148, 163, 184, 0.18);
-            padding-left: 0.8rem;
-            padding-right: 0.8rem;
-            padding-top: 0.3rem;
-            padding-bottom: 0.3rem;
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            border-radius: 9999px;
-          }
+      @keyframes nav-blur-dark {
+        from {
+          border: 0px;
+        }
+        to {
+          box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+          background: rgba(15, 23, 42, 0.72);
+          backdrop-filter: blur(20px);
+          border-width: 1px;
+          border-color: rgba(148, 163, 184, 0.18);
+          padding-left: 0.8rem;
+          padding-right: 0.8rem;
+          padding-top: 0.3rem;
+          padding-bottom: 0.3rem;
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          border-radius: 9999px;
         }
       }
     </style>
