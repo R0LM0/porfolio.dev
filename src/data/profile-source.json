@@ -61,6 +61,10 @@
     {
       "label": "Contacto",
       "href": "/#contact"
+    },
+    {
+      "label": "CV",
+      "href": "/cv"
     }
   ],
   "socialLinks": [
