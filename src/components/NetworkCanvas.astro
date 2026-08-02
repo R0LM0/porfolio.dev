@@ -1,0 +1,250 @@
+---
+---
+
+<canvas
+  id="network-canvas"
+  aria-hidden="true"
+  class="pointer-events-none absolute inset-0 z-0 h-full w-full"
+></canvas>
+
+<script>
+  const DPR_CAP = 2;
+  const DENSITY_DIVISOR = 9000;
+  const MIN_NODES = 45;
+  const MAX_NODES = 90;
+  const ACCENT_RATIO = 0.25;
+  const LINK_DISTANCE = 140;
+  const MOUSE_LINK_DISTANCE = 170;
+  const MAX_SPEED = 0.35;
+
+  const PALETTES = {
+    light: {
+      node: "rgba(15, 23, 42, 0.35)",
+      accentNode: "rgba(217, 119, 6, 0.55)",
+      lineRGB: "100, 116, 139",
+      accentLineRGB: "217, 119, 6",
+      lineAlpha: 0.28,
+    },
+    dark: {
+      node: "rgba(148, 163, 184, 0.45)",
+      accentNode: "rgba(251, 191, 36, 0.6)",
+      lineRGB: "148, 163, 184",
+      accentLineRGB: "251, 191, 36",
+      lineAlpha: 0.22,
+    },
+  };
+
+  interface NetworkNode {
+    x: number;
+    y: number;
+    vx: number;
+    vy: number;
+    r: number;
+    accent: boolean;
+  }
+
+  let teardown: (() => void) | null = null;
+
+  function initNetworkCanvas(): void {
+    if (teardown) teardown();
+
+    const element = document.getElementById("network-canvas");
+    if (!(element instanceof HTMLCanvasElement)) return;
+    const context = element.getContext("2d");
+    if (!context) return;
+    const canvas: HTMLCanvasElement = element;
+    const ctx: CanvasRenderingContext2D = context;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    let width = 0;
+    let height = 0;
+    let nodes: NetworkNode[] = [];
+    let rafId: number | null = null;
+    let running = false;
+    let inView = true;
+    let isDark = document.documentElement.classList.contains("dark");
+    const mouse = { x: -9999, y: -9999 };
+
+    const palette = () => (isDark ? PALETTES.dark : PALETTES.light);
+
+    const nodeCount = (): number =>
+      Math.min(
+        MAX_NODES,
+        Math.max(MIN_NODES, Math.round((width * height) / DENSITY_DIVISOR))
+      );
+
+    const randomVelocity = (): number =>
+      (Math.random() - 0.5) * 2 * MAX_SPEED || MAX_SPEED / 2;
+
+    function initNodes(): void {
+      const count = nodeCount();
+      nodes = Array.from({ length: count }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: randomVelocity(),
+        vy: randomVelocity(),
+        r: 1 + Math.random() * 1.5,
+        accent: Math.random() < ACCENT_RATIO,
+      }));
+    }
+
+    function drawFrame(move: boolean): void {
+      const p = palette();
+      ctx.clearRect(0, 0, width, height);
+
+      if (move) {
+        for (const node of nodes) {
+          node.x += node.vx;
+          node.y += node.vy;
+          if (node.x < 0 || node.x > width) node.vx *= -1;
+          if (node.y < 0 || node.y > height) node.vy *= -1;
+        }
+      }
+
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dx = a.x - b.x;
+          const dy = a.y - b.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < LINK_DISTANCE) {
+            const alpha = (1 - dist / LINK_DISTANCE) * p.lineAlpha;
+            const rgb = a.accent || b.accent ? p.accentLineRGB : p.lineRGB;
+            ctx.strokeStyle = `rgba(${rgb}, ${alpha.toFixed(3)})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(b.x, b.y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      for (const node of nodes) {
+        const dist = Math.hypot(node.x - mouse.x, node.y - mouse.y);
+        if (dist < MOUSE_LINK_DISTANCE) {
+          const alpha = (1 - dist / MOUSE_LINK_DISTANCE) * p.lineAlpha * 1.6;
+          ctx.strokeStyle = `rgba(${p.accentLineRGB}, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(node.x, node.y);
+          ctx.lineTo(mouse.x, mouse.y);
+          ctx.stroke();
+        }
+      }
+
+      for (const node of nodes) {
+        ctx.fillStyle = node.accent ? p.accentNode : p.node;
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, node.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function start(): void {
+      if (running || reducedMotion.matches || !inView || document.hidden) return;
+      running = true;
+      rafId = requestAnimationFrame(loop);
+    }
+
+    function stop(): void {
+      running = false;
+      if (rafId !== null) cancelAnimationFrame(rafId);
+      rafId = null;
+    }
+
+    function loop(): void {
+      drawFrame(true);
+      rafId = requestAnimationFrame(loop);
+    }
+
+    function resize(): void {
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+      width = rect.width;
+      height = rect.height;
+      const dpr = Math.min(window.devicePixelRatio || 1, DPR_CAP);
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      initNodes();
+      if (reducedMotion.matches) drawFrame(false);
+    }
+
+    let resizeTimer: number | undefined;
+    const onResize = (): void => {
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(resize, 150);
+    };
+
+    const onPointerMove = (event: PointerEvent): void => {
+      const rect = canvas.getBoundingClientRect();
+      mouse.x = event.clientX - rect.left;
+      mouse.y = event.clientY - rect.top;
+    };
+
+    const onPointerLeave = (): void => {
+      mouse.x = -9999;
+      mouse.y = -9999;
+    };
+
+    const onVisibilityChange = (): void => {
+      if (document.hidden) stop();
+      else start();
+    };
+
+    const onMotionChange = (): void => {
+      if (reducedMotion.matches) {
+        stop();
+        drawFrame(false);
+      } else {
+        start();
+      }
+    };
+
+    const visibilityObserver = new IntersectionObserver((entries) => {
+      inView = entries[0]?.isIntersecting ?? true;
+      if (inView) start();
+      else stop();
+    });
+    visibilityObserver.observe(canvas);
+
+    const themeObserver = new MutationObserver(() => {
+      isDark = document.documentElement.classList.contains("dark");
+      if (reducedMotion.matches) drawFrame(false);
+    });
+    themeObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
+
+    window.addEventListener("resize", onResize);
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
+    document.documentElement.addEventListener("pointerleave", onPointerLeave);
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    reducedMotion.addEventListener("change", onMotionChange);
+
+    resize();
+    start();
+
+    teardown = () => {
+      stop();
+      window.clearTimeout(resizeTimer);
+      visibilityObserver.disconnect();
+      themeObserver.disconnect();
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("pointermove", onPointerMove);
+      document.documentElement.removeEventListener("pointerleave", onPointerLeave);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      reducedMotion.removeEventListener("change", onMotionChange);
+      teardown = null;
+    };
+  }
+
+  document.addEventListener("astro:page-load", initNetworkCanvas);
+  document.addEventListener("astro:before-swap", () => {
+    if (teardown) teardown();
+  });
+</script>

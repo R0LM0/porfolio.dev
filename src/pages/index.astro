@@ -8,6 +8,7 @@ import Experience from "@/components/Experience.astro";
 import Projects from "@/components/Projects.astro";
 import SectionContainer from "@/components/SectionContainer.astro";
 import Hero from "@/components/Hero.astro";
+import NetworkCanvas from "@/components/NetworkCanvas.astro";
 import TitleSection from "@/components/TitleSection.astro";
 import Skills from "@/components/Skills.astro";
 import Contact from "@/components/Contact.astro";
@@ -19,7 +20,8 @@ import { site } from "@/data/portfolio";
   description={site.description}
 >
   <main class="px-4">
-    <SectionContainer id="home" class="py-16 md:py-36">
+    <SectionContainer id="home" class="relative py-16 md:py-36">
+      <NetworkCanvas />
       <Hero />
     </SectionContainer>
     <div class="space-y-24">

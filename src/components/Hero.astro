@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import Badge from "@/components/Badge.astro";
 import GitHubIcon from "@/components/icons/GitHub.astro";
 import LinkedInIcon from "@/components/icons/LinkedIn.astro";
@@ -8,12 +9,15 @@ import SocialPill from "@/components/SocialPill.astro";
 import { site } from "@/data/portfolio";
 ---
 
-<div class="max-w-2xl">
+<div class="relative z-10 max-w-2xl">
   <div class="flex gap-4 mb-4">
-    <img
+    <Image
       class="rounded-full shadow-lg size-16 object-cover"
       src="/images/profile/avatar.jpg"
       alt={site.shortName}
+      width={128}
+      height={128}
+      loading="eager"
     />
     <a
       href={site.linkedinUrl}
@@ -51,7 +55,7 @@ import { site } from "@/data/portfolio";
       <GitHubIcon class="size-4" />
       Código y proyectos
     </SocialPill>
-    <SocialPill href={site.resumeUrl}>
+    <SocialPill href="/cv">
       <LinkIcon class="size-4" />
       CV
     </SocialPill>
