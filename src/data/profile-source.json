@@ -180,6 +180,55 @@
       "repo": "https://github.com/R0LM0/veo-next"
     },
     {
+      "title": "Consulting Report",
+      "period": "2026",
+      "description": "Sistema de reportes mensuales de consultoría: registro de actividades día a día y generación automática del informe institucional en Word y el recibo en Excel.",
+      "outcome": "Implementé autenticación con Auth.js, persistencia con Prisma + PostgreSQL y generación documental con docxtemplater y ExcelJS, desplegado en dominio propio.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Auth.js"
+      ],
+      "image": "/images/projects/consulting-report-preview.png",
+      "imageAlt": "Captura del sistema Consulting Report",
+      "href": "https://report.r0lm0.dev/",
+      "repo": "https://github.com/R0LM0/consulting-report"
+    },
+    {
+      "title": "SOMM",
+      "period": "2026",
+      "description": "Servidor MCP que recomienda el mejor modelo de IA por rol de agente según las suscripciones reales del usuario, cruzando benchmarks y precios de OpenRouter con OpenCode Go/Zen.",
+      "outcome": "Construí un wizard interactivo de configuración, gráfico calidad/precio en consola con frontera de Pareto, estimación de costos mensuales por agente y exportación segura de configuración.",
+      "stack": [
+        "Go",
+        "MCP",
+        "OpenRouter",
+        "OpenCode"
+      ],
+      "image": "/images/projects/project-somm.svg",
+      "imageAlt": "Ilustración del proyecto SOMM",
+      "repo": "https://github.com/R0LM0/somm"
+    },
+    {
+      "title": "Biblioteca Académica",
+      "period": "2026",
+      "description": "Sistema de gestión de biblioteca académica: usuarios, catálogo, ejemplares y préstamos con control de acceso por roles (admin, bibliotecario y estudiante).",
+      "outcome": "Apliqué reglas de negocio como ISBN y códigos de ejemplar únicos, límite de 3 préstamos activos y transacciones atómicas de préstamo/devolución, con tests en Vitest.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "JWT"
+      ],
+      "image": "/images/projects/biblioteca-preview.png",
+      "imageAlt": "Captura del sistema de Biblioteca Académica",
+      "href": "https://biblioteca.r0lm0.dev/",
+      "repo": "https://github.com/R0LM0/sistema-gestion-biblioteca-academica"
+    },
+    {
       "title": "AquaSync",
       "period": "Diciembre 2024 - Febrero 2025",
       "description": "Aplicación móvil para trabajo de campo con captura geoespacial, sincronización con API REST y soporte offline-first.",

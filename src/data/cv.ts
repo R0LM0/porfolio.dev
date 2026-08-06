@@ -10,12 +10,15 @@ export interface CvContact {
   linkedinLabel: string;
   github: string;
   githubLabel: string;
+  portfolio: string;
+  portfolioLabel: string;
 }
 
 export interface CvSections {
   contact: string;
   skills: string;
   experience: string;
+  projects: string;
   education: string;
 }
 
@@ -31,6 +34,15 @@ export interface CvExperience {
   location: string;
   bullets: string[];
   stack: string[];
+}
+
+export interface CvProject {
+  title: string;
+  period: string;
+  description: string;
+  stack: string[];
+  href?: string;
+  repo?: string;
 }
 
 export interface CvEducation {
@@ -54,6 +66,7 @@ export interface CvData {
   sections: CvSections;
   skillGroups: CvSkillGroup[];
   experience: CvExperience[];
+  projects: CvProject[];
   education: CvEducation[];
 }
 
@@ -64,6 +77,8 @@ const contact = {
   linkedinLabel: "linkedin.com/in/lenin-osorio",
   github: site.githubUrl,
   githubLabel: "github.com/R0LM0",
+  portfolio: "https://www.r0lm0.dev/",
+  portfolioLabel: "www.r0lm0.dev",
 };
 
 export const cv: Record<CvLang, CvData> = {
@@ -86,6 +101,7 @@ export const cv: Record<CvLang, CvData> = {
       contact: "Contacto",
       skills: "Habilidades técnicas",
       experience: "Experiencia",
+      projects: "Proyectos personales",
       education: "Educación",
     },
     skillGroups: [
@@ -151,6 +167,34 @@ export const cv: Record<CvLang, CvData> = {
         stack: [".NET Framework", "MVC", "RDLC"],
       },
     ],
+    projects: [
+      {
+        title: "Consulting Report",
+        period: "2026",
+        description:
+          "Sistema de reportes mensuales de consultoría: registro de actividades y generación automática del informe institucional en Word (docxtemplater) y el recibo en Excel (ExcelJS), con autenticación y numeración correlativa.",
+        stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Auth.js"],
+        href: "https://report.r0lm0.dev/",
+        repo: "https://github.com/R0LM0/consulting-report",
+      },
+      {
+        title: "SOMM — Model Advisor MCP",
+        period: "2026",
+        description:
+          "Servidor MCP en Go que recomienda el mejor modelo de IA por rol de agente según las suscripciones reales del usuario, cruzando benchmarks y precios de OpenRouter con OpenCode Go/Zen; incluye wizard de configuración y gráfico calidad/precio en consola.",
+        stack: ["Go", "MCP", "OpenRouter", "OpenCode"],
+        repo: "https://github.com/R0LM0/somm",
+      },
+      {
+        title: "Biblioteca Académica",
+        period: "2026",
+        description:
+          "Sistema de gestión de biblioteca académica con usuarios, catálogo, ejemplares y préstamos, control de acceso por roles y reglas de negocio (ISBN únicos, límite de 3 préstamos activos, transacciones atómicas), con tests en Vitest.",
+        stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
+        href: "https://biblioteca.r0lm0.dev/",
+        repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
+      },
+    ],
     education: [
       {
         title: "Ingeniería en Sistemas de Información",
@@ -179,6 +223,7 @@ export const cv: Record<CvLang, CvData> = {
       contact: "Contact",
       skills: "Technical Skills",
       experience: "Experience",
+      projects: "Personal Projects",
       education: "Education",
     },
     skillGroups: [
@@ -242,6 +287,34 @@ export const cv: Record<CvLang, CvData> = {
           "Participated in improvements for internal administrative subsystems.",
         ],
         stack: [".NET Framework", "MVC", "RDLC"],
+      },
+    ],
+    projects: [
+      {
+        title: "Consulting Report",
+        period: "2026",
+        description:
+          "Monthly consulting report system: activity logging and automatic generation of the institutional Word report (docxtemplater) and Excel receipt (ExcelJS), with authentication and sequential numbering.",
+        stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Auth.js"],
+        href: "https://report.r0lm0.dev/",
+        repo: "https://github.com/R0LM0/consulting-report",
+      },
+      {
+        title: "SOMM — Model Advisor MCP",
+        period: "2026",
+        description:
+          "MCP server written in Go that recommends the best AI model per agent role based on the user's actual subscriptions, cross-referencing OpenRouter benchmarks and pricing with OpenCode Go/Zen; includes a setup wizard and a console quality/price chart.",
+        stack: ["Go", "MCP", "OpenRouter", "OpenCode"],
+        repo: "https://github.com/R0LM0/somm",
+      },
+      {
+        title: "Academic Library",
+        period: "2026",
+        description:
+          "Academic library management system with users, catalog, copies and loans, role-based access control and business rules (unique ISBNs, 3-active-loan limit, atomic loan/return transactions), tested with Vitest.",
+        stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
+        href: "https://biblioteca.r0lm0.dev/",
+        repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
       },
     ],
     education: [

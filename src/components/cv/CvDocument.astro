@@ -2,6 +2,7 @@
 import type { CvData } from "@/data/cv";
 import GitHubIcon from "@/components/icons/GitHub.astro";
 import LinkedInIcon from "@/components/icons/LinkedIn.astro";
+import LinkIcon from "@/components/icons/Link.astro";
 import MailIcon from "@/components/icons/Mail.astro";
 
 interface Props {
@@ -83,6 +84,17 @@ const sectionTitle =
               {data.contact.githubLabel}
             </a>
           </li>
+          <li class="flex items-center gap-2">
+            <LinkIcon class="size-4 shrink-0 text-slate-500" />
+            <a
+              href={data.contact.portfolio}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="break-all transition hover:text-amber-600"
+            >
+              {data.contact.portfolioLabel}
+            </a>
+          </li>
         </ul>
       </section>
 
@@ -135,6 +147,47 @@ const sectionTitle =
                 </ul>
                 <ul class="mt-2 flex flex-wrap gap-1">
                   {job.stack.map((tech) => (
+                    <li class="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600 ring-1 ring-slate-200 print:bg-white">
+                      {tech}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="cv-block mt-8 print:mt-6">
+        <h2 class={sectionTitle}>{data.sections.projects}</h2>
+        <div class="space-y-4 print:space-y-3">
+          {
+            data.projects.map((project) => (
+              <div class="cv-entry">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+                  <h3 class="text-base font-bold text-slate-900">
+                    {project.href || project.repo ? (
+                      <a
+                        href={project.href ?? project.repo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="transition hover:text-amber-600"
+                      >
+                        {project.title}
+                      </a>
+                    ) : (
+                      project.title
+                    )}
+                  </h3>
+                  <span class="text-xs font-semibold uppercase tracking-wide text-amber-600 print:text-slate-600">
+                    {project.period}
+                  </span>
+                </div>
+                <p class="mt-1 text-sm leading-relaxed text-slate-700">
+                  {project.description}
+                </p>
+                <ul class="mt-2 flex flex-wrap gap-1">
+                  {project.stack.map((tech) => (
                     <li class="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600 ring-1 ring-slate-200 print:bg-white">
                       {tech}
                     </li>

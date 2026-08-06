@@ -84,7 +84,7 @@ Interfaces de producto con React, Vite, TypeScript y Next.js, priorizando veloci
 | **R3.chat** | Implementé arquitectura full-stack con React, NestJS, PostgreSQL, WebSockets, OAuth con Google/GitHub y configuración de seguridad con Cloudflare. | React, NestJS, PostgreSQL | [Demo](https://r3chat.r0lm0.dev/) |
 | **Handyman Proforma** | Implementé un flujo privado con Next.js, Auth.js, Prisma y exportación PDF para generar cotizaciones claras, reutilizables y listas para negocio real. | Next.js, TypeScript, Prisma, Auth.js | [Demo](https://handyman-proforma.vercel.app/) · [Repo](https://github.com/R0LM0/handyman-proforma) |
 | **VEO Landing** | Diseñé una experiencia clara y mobile-first para presentar el proyecto de mi esposa con identidad visual cuidada, navegación simple y despliegue en dominio propio. | Next.js, TypeScript, Tailwind CSS, Radix UI | [Demo](https://veo.r0lm0.dev/) · [Repo](https://github.com/R0LM0/veo-next) |
-| **AquaSync** | Permitió recolectar datos catastrales, capturar imágenes asociadas y seguir operando incluso con conectividad limitada. | Flutter, REST API, Offline Sync | — |
+| **Consulting Report** | Implementé autenticación con Auth.js, persistencia con Prisma + PostgreSQL y generación documental con docxtemplater y ExcelJS, desplegado en dominio propio. | Next.js, TypeScript, Prisma, PostgreSQL | [Demo](https://report.r0lm0.dev/) · [Repo](https://github.com/R0LM0/consulting-report) |
 
 ## Contacto
 
