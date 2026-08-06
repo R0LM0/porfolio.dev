@@ -2,11 +2,11 @@
 
 ## Headline
 
-`Lenin Osorio | Full-Stack Engineer | Full-Stack Engineer con foco en .NET, frontend, mobile y arquitectura de producto`
+`Lenin Osorio | Full-Stack Engineer | Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter — de APIs a productos completos`
 
 ## About
 
-Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS + PostgreSQL para backend open source; y Flutter para mobile. Trabajo con criterio técnico, rendimiento y mantenimiento a largo plazo para construir productos claros, confiables y bien resueltos. Trabajo desde Managua, Nicaragua, con foco en calidad, arquitectura, APIs y experiencia de usuario.
+Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Flujo de trabajo asistido por IA con Kimi Code, OpenCode y servidores MCP propios. Trabajo con criterio técnico, rendimiento y mantenimiento a largo plazo para construir productos claros, confiables y bien resueltos. Trabajo desde Managua, Nicaragua, con foco en calidad, arquitectura, APIs y experiencia de usuario.
 
 ## Short summary
 
@@ -60,12 +60,17 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 - JWT
 - Cookies
 - REST APIs
+- Go
 - PostgreSQL
 - Docker
 - Cloudflare
 - Git
 - CI/CD
 - WebSockets
+- Kimi Code
+- OpenCode
+- MCP
+- Obsidian
 
 ## Suggested links
 

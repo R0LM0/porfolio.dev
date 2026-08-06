@@ -91,7 +91,7 @@ export const cv: Record<CvLang, CvData> = {
       name: site.name,
       role: site.role,
       summary:
-        "Ingeniero de software Full-Stack especializado en el ecosistema .NET, sistemas backend escalables y aplicaciones geoespaciales. Experiencia construyendo y manteniendo software de nivel productivo, incluyendo APIs REST, aplicaciones móviles y plataformas de negocio para organizaciones del sector público y privado. Sólida formación en arquitectura limpia, optimización de rendimiento, autenticación/autorización y diseño de bases de datos. Cómodo trabajando tanto en modernización de sistemas heredados como en el desarrollo de sistemas nuevos. Desarrollador proactivo y autodidacta, con experiencia colaborando en sistemas operativos reales, entregando soluciones confiables y dando soporte a flujos de negocio críticos en entornos distribuidos.",
+        "Ingeniero de software Full-Stack con base sólida en el ecosistema .NET y trabajo real en Next.js, NestJS, Go y Flutter. Experiencia construyendo y manteniendo software de nivel productivo, incluyendo APIs REST, aplicaciones web y móviles, herramientas de desarrollo y plataformas de negocio para organizaciones del sector público y privado. Sólida formación en arquitectura limpia, optimización de rendimiento, autenticación/autorización y diseño de bases de datos. Cómodo trabajando tanto en modernización de sistemas heredados como en el desarrollo de sistemas nuevos. Desarrollador proactivo y autodidacta, con flujo de trabajo asistido por IA y experiencia colaborando en sistemas operativos reales, entregando soluciones confiables y dando soporte a flujos de negocio críticos en entornos distribuidos.",
     },
     contact: {
       ...contact,
@@ -119,7 +119,11 @@ export const cv: Record<CvLang, CvData> = {
       },
       {
         title: "Backend open source",
-        items: ["NestJS", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+        items: ["NestJS", "Go", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+      },
+      {
+        title: "Herramientas IA",
+        items: ["Kimi Code", "OpenCode", "MCP", "Obsidian"],
       },
     ],
     experience: [
@@ -194,6 +198,15 @@ export const cv: Record<CvLang, CvData> = {
         href: "https://biblioteca.r0lm0.dev/",
         repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
       },
+      {
+        title: "NovaStrike",
+        period: "2025",
+        description:
+          "Shooter espacial web (proyecto universitario) construido con Phaser + React: campaña con niveles y jefes, multiplayer cooperativo en tiempo real con Socket.IO y ranking global con logros.",
+        stack: ["Phaser", "React", "TypeScript", "Socket.IO", "Vite"],
+        href: "https://nova.r0lm0.dev/",
+        repo: "https://github.com/R0LM0/novastrike-web",
+      },
     ],
     education: [
       {
@@ -213,7 +226,7 @@ export const cv: Record<CvLang, CvData> = {
       name: site.name,
       role: site.role,
       summary:
-        "Full-Stack Software Engineer specialized in the .NET ecosystem, scalable backend systems and geospatial applications. Experienced in building and maintaining production-grade software including REST APIs, mobile applications and business platforms for both public and private sector organizations. Strong background in clean architecture, performance optimization, authentication/authorization and database design. Comfortable working with legacy modernization as well as new system development. Proactive and self-taught developer with experience collaborating on real-world operational systems, delivering reliable solutions and supporting critical business workflows in distributed environments.",
+        "Full-Stack Software Engineer with a strong foundation in the .NET ecosystem and real-world work in Next.js, NestJS, Go and Flutter. Experienced in building and maintaining production-grade software including REST APIs, web and mobile applications, developer tooling and business platforms for both public and private sector organizations. Strong background in clean architecture, performance optimization, authentication/authorization and database design. Comfortable working with legacy modernization as well as new system development. Proactive and self-taught developer with an AI-assisted workflow, experienced in collaborating on real-world operational systems, delivering reliable solutions and supporting critical business workflows in distributed environments.",
     },
     contact: {
       ...contact,
@@ -241,7 +254,11 @@ export const cv: Record<CvLang, CvData> = {
       },
       {
         title: "Open-Source Backend",
-        items: ["NestJS", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+        items: ["NestJS", "Go", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+      },
+      {
+        title: "AI Tooling",
+        items: ["Kimi Code", "OpenCode", "MCP", "Obsidian"],
       },
     ],
     experience: [
@@ -315,6 +332,15 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
         href: "https://biblioteca.r0lm0.dev/",
         repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
+      },
+      {
+        title: "NovaStrike",
+        period: "2025",
+        description:
+          "Web space shooter (university project) built with Phaser + React: campaign with levels and bosses, real-time co-op multiplayer via Socket.IO and a global leaderboard with achievements.",
+        stack: ["Phaser", "React", "TypeScript", "Socket.IO", "Vite"],
+        href: "https://nova.r0lm0.dev/",
+        repo: "https://github.com/R0LM0/novastrike-web",
       },
     ],
     education: [

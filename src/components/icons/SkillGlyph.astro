@@ -189,7 +189,24 @@ const is = (...values: string[]) => values.includes(normalized);
       </svg>
     )
   }
-  {!is("react", "vite", "typescript", "next.js", "nextjs", "flutter", "dart", "android", ".net", ".net 8/9", "asp.net core", "sql server", "nestjs", "postgresql", "docker", "cloudflare", "git", "ci/cd", "websockets", "jwt", "cookies", "offline-first") && (
+  {
+    is("go", "golang") && (
+      <svg viewBox="0 0 48 48" class="size-full" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="10" y="10" width="28" height="28" rx="9" class="fill-cyan-400/20 stroke-cyan-200/80" />
+        <text x="24" y="28" text-anchor="middle" class="fill-cyan-100 text-[12px] font-bold" stroke="none">Go</text>
+      </svg>
+    )
+  }
+  {
+    is("mcp") && (
+      <svg viewBox="0 0 48 48" class="size-full" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 12 36 18v12L24 36 12 30V18L24 12Z" class="fill-violet-400/20 stroke-violet-200/80" />
+        <circle cx="24" cy="24" r="3" class="fill-violet-100 stroke-violet-100" />
+        <path d="M24 15v6M24 27v6M15 20l5 3M33 20l-5 3" class="stroke-violet-100/80" />
+      </svg>
+    )
+  }
+  {!is("react", "vite", "typescript", "next.js", "nextjs", "flutter", "dart", "android", ".net", ".net 8/9", "asp.net core", "sql server", "nestjs", "postgresql", "docker", "cloudflare", "git", "ci/cd", "websockets", "jwt", "cookies", "offline-first", "go", "golang", "mcp") && (
     <span class="text-base font-semibold tracking-[0.18em] text-white/90">
       {label
         .split(/\s+/)

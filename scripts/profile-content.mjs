@@ -17,6 +17,7 @@ const skillIconMap = {
   ".NET Framework": "dotnet",
   "ASP.NET Core": "dotnet",
   NestJS: "nestjs",
+  Go: "go",
   "REST APIs": "postman",
   PostgreSQL: "postgres",
   MySQL: "mysql",
@@ -31,6 +32,7 @@ const skillIconMap = {
   "Responsive Design": "figma",
   Flutter: "flutter",
   "Offline Sync": "firebase",
+  Obsidian: "obsidian",
 };
 
 const typingLines = githubProfile.typingLines ?? [

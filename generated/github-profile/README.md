@@ -1,11 +1,11 @@
 <!-- Generated from porfolio.dev source -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=2800&pause=1200&center=true&vCenter=true&width=920&lines=Full-Stack%20Engineer%20especializado%20en%20React%2C%20.NET%20y%20Flutter;Frontend%20con%20Vite%20y%20Next.js%3B%20backend%20enterprise%20y%20open%20source;Arquitectura%20limpia%2C%20producto%20y%20ejecuci%C3%B3n%20real" alt="Typing intro for Lenin Gilberto Osorio Martinez" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=20&duration=2800&pause=1200&center=true&vCenter=true&width=920&lines=Full-Stack%20Engineer%3A%20.NET%2C%20Next.js%2FNestJS%2C%20Go%20y%20Flutter;APIs%2C%20frontend%2C%20mobile%20y%20tooling%20con%20IA%20en%20producci%C3%B3n;Arquitectura%20limpia%2C%20producto%20y%20ejecuci%C3%B3n%20real" alt="Typing intro for Lenin Gilberto Osorio Martinez" />
 </div>
 
 <h1 align="center">Hola, soy r0lm0</h1>
-<p align="center"><strong>Full-Stack Engineer con foco en .NET, frontend, mobile y arquitectura de producto</strong></p>
-<p align="center">Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS + PostgreSQL para backend open source; y Flutter para mobile.</p>
+<p align="center"><strong>Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter — de APIs a productos completos</strong></p>
+<p align="center">Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Flujo de trabajo asistido por IA con Kimi Code, OpenCode y servidores MCP propios.</p>
 
 <div align="center">
   <a href="https://r0lm0.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio badge" /></a>
@@ -20,14 +20,14 @@
   <tr>
     <td width="56%" valign="top">
       <strong>Qué construyo</strong><br /><br />
-      • Frontend principal con React, Vite, TypeScript y Next.js<br />• Backend enterprise con .NET y SQL Server<br />• Backend open source con NestJS, PostgreSQL y Flutter para mobile
+      • Frontend principal con React, Vite, TypeScript y Next.js<br />• Backend enterprise con .NET y SQL Server<br />• Backend open source con NestJS, Go y PostgreSQL; Flutter para mobile
       <br /><br />
       <strong>Snapshot profesional</strong><br /><br />
       • Especializado en .NET, backend escalable y software de negocio en producción.<br />• Experiencia entregando REST APIs, frontend de operaciones y soluciones para sector público y privado.<br />• Cómodo modernizando sistemas legacy, afinando rendimiento y resolviendo autenticación, seguridad y diseño de datos.
     </td>
     <td width="44%" valign="top">
       <strong>Ahora mismo</strong><br /><br />
-      **Enfoque:** Frontend architecture · Product-oriented engineering · Enterprise applications · API design<br /><br />**Aprendiendo:** Cloud architecture · Microservices · DevOps<br /><br />**Preguntame sobre:** React · Vite · TypeScript · Next.js · Flutter · NestJS · .NET
+      **Enfoque:** Frontend architecture · Product-oriented engineering · Enterprise applications · API design<br /><br />**Aprendiendo:** Cloud architecture · Microservices · DevOps · Tauri<br /><br />**Preguntame sobre:** React · Vite · TypeScript · Next.js · Flutter · NestJS · .NET
     </td>
   </tr>
 </table>
