@@ -35,7 +35,9 @@
       "Next.js",
       "Flutter",
       "NestJS",
-      ".NET"
+      ".NET",
+      "Go",
+      "MCP"
     ],
     "funFact": "Code is like humor. When you have to explain it, it's bad.",
     "portfolioUrl": "https://r0lm0.dev",
@@ -346,10 +348,12 @@
     },
     {
       "title": "AI & Dev tooling",
-      "description": "Flujo de desarrollo asistido por IA: agentes de código, servidores MCP propios y gestión de conocimiento para trabajar más rápido sin perder criterio técnico.",
+      "description": "Construyo el tooling que uso: servidores MCP propios en Go, memoria persistente para agentes y un flujo de desarrollo asistido por IA con criterio técnico sobre cada decisión.",
       "items": [
-        "Kimi Code",
+        "Claude Code",
         "OpenCode",
+        "Kimi Code",
+        "Pi",
         "MCP",
         "Obsidian"
       ]
@@ -361,11 +365,25 @@
       "APIs, frontend, mobile y tooling con IA en producción",
       "Arquitectura limpia, producto y ejecución real"
     ],
-    "summary": "Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Flujo de trabajo asistido por IA con Kimi Code, OpenCode y servidores MCP propios.",
+    "summary": "Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Construyo mi propio tooling para agentes de IA — servidores MCP en Go y memoria persistente — y trabajo con Claude Code, OpenCode y Pi.",
     "featuredFocus": [
       "Frontend principal con React, Vite, TypeScript y Next.js",
       "Backend enterprise con .NET y SQL Server",
-      "Backend open source con NestJS, Go y PostgreSQL; Flutter para mobile"
+      "Backend open source con NestJS, Go y PostgreSQL; Flutter para mobile",
+      "Tooling propio para agentes de IA: servidores MCP en Go y memoria persistente"
+    ],
+    "snapshot": [
+      "Backend enterprise con .NET 8/9 y SQL Server, y backend open source con NestJS, Go y PostgreSQL.",
+      "Frontend de producto con React, Vite, TypeScript y Next.js; mobile offline-first con Flutter.",
+      "Tooling propio para agentes de IA: servidores MCP en Go, memoria persistente con SQLite y flujo asistido con Claude Code, OpenCode y Pi.",
+      "Cómodo modernizando sistemas legacy, afinando rendimiento y resolviendo autenticación, seguridad y diseño de datos."
+    ],
+    "featuredProjects": [
+      "SOMM",
+      "Consulting Report",
+      "R3.chat",
+      "Biblioteca Académica",
+      "AquaSync"
     ]
   }
 }

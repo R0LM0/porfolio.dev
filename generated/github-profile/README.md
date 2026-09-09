@@ -5,7 +5,7 @@
 
 <h1 align="center">Hola, soy r0lm0</h1>
 <p align="center"><strong>Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter — de APIs a productos completos</strong></p>
-<p align="center">Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Flujo de trabajo asistido por IA con Kimi Code, OpenCode y servidores MCP propios.</p>
+<p align="center">Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Construyo mi propio tooling para agentes de IA — servidores MCP en Go y memoria persistente — y trabajo con Claude Code, OpenCode y Pi.</p>
 
 <div align="center">
   <a href="https://r0lm0.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio badge" /></a>
@@ -20,14 +20,14 @@
   <tr>
     <td width="56%" valign="top">
       <strong>Qué construyo</strong><br /><br />
-      • Frontend principal con React, Vite, TypeScript y Next.js<br />• Backend enterprise con .NET y SQL Server<br />• Backend open source con NestJS, Go y PostgreSQL; Flutter para mobile
+      • Frontend principal con React, Vite, TypeScript y Next.js<br />• Backend enterprise con .NET y SQL Server<br />• Backend open source con NestJS, Go y PostgreSQL; Flutter para mobile<br />• Tooling propio para agentes de IA: servidores MCP en Go y memoria persistente
       <br /><br />
       <strong>Snapshot profesional</strong><br /><br />
-      • Especializado en .NET, backend escalable y software de negocio en producción.<br />• Experiencia entregando REST APIs, frontend de operaciones y soluciones para sector público y privado.<br />• Cómodo modernizando sistemas legacy, afinando rendimiento y resolviendo autenticación, seguridad y diseño de datos.
+      • Backend enterprise con .NET 8/9 y SQL Server, y backend open source con NestJS, Go y PostgreSQL.<br />• Frontend de producto con React, Vite, TypeScript y Next.js; mobile offline-first con Flutter.<br />• Tooling propio para agentes de IA: servidores MCP en Go, memoria persistente con SQLite y flujo asistido con Claude Code, OpenCode y Pi.<br />• Cómodo modernizando sistemas legacy, afinando rendimiento y resolviendo autenticación, seguridad y diseño de datos.
     </td>
     <td width="44%" valign="top">
       <strong>Ahora mismo</strong><br /><br />
-      **Enfoque:** Frontend architecture · Product-oriented engineering · Enterprise applications · API design<br /><br />**Aprendiendo:** Cloud architecture · Microservices · DevOps · Tauri<br /><br />**Preguntame sobre:** React · Vite · TypeScript · Next.js · Flutter · NestJS · .NET
+      <strong>Enfoque:</strong> Frontend architecture · Product-oriented engineering · Enterprise applications · API design<br /><br /><strong>Aprendiendo:</strong> Cloud architecture · Microservices · DevOps · Tauri<br /><br /><strong>Preguntame sobre:</strong> React · Vite · TypeScript · Next.js · Flutter · NestJS · .NET · Go · MCP
     </td>
   </tr>
 </table>
@@ -37,12 +37,37 @@
 ### Frontend
 Interfaces de producto con React, Vite, TypeScript y Next.js, priorizando velocidad, claridad y mantenibilidad.
 
-<img src="https://skillicons.dev/icons?i=react,vite,ts,astro,tailwind,html,css&theme=dark" alt="Frontend icons" />
+<img src="https://skillicons.dev/icons?i=react,vite,ts,nextjs,astro,tailwind,html,css&theme=dark" alt="Frontend icons" />
 
 `React` `Vite` `TypeScript` `Next.js` `Astro` `Tailwind CSS` `HTML` `CSS`
 
-## Experiencia reciente
+### Mobile
+Aplicaciones móviles con Flutter para Android, enfocadas en experiencia usable, sincronización y trabajo de campo.
 
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" alt="Mobile icons" />
+
+`Flutter` `Dart` `Android` `Offline-first`
+
+### Backend enterprise
+Sistemas con .NET y SQL Server para entornos institucionales y licenciados, con foco en estabilidad y operación.
+
+<img src="https://skillicons.dev/icons?i=dotnet,windows,postman&theme=dark" alt="Backend enterprise icons" />
+
+`.NET 8/9` `ASP.NET Core` `SQL Server` `IIS` `JWT` `Cookies` `REST APIs`
+
+### Backend open source
+Servicios con NestJS y Go sobre PostgreSQL para productos flexibles y abiertos, con despliegue y soporte técnico ordenado.
+
+<img src="https://skillicons.dev/icons?i=nestjs,go,postgres,docker,cloudflare,git,githubactions,postman&theme=dark" alt="Backend open source icons" />
+
+`NestJS` `Go` `PostgreSQL` `Docker` `Cloudflare` `Git` `CI/CD` `WebSockets` `REST APIs`
+
+### AI & Dev tooling
+Construyo el tooling que uso: servidores MCP propios en Go, memoria persistente para agentes y un flujo de desarrollo asistido por IA con criterio técnico sobre cada decisión.
+
+`Claude Code` `OpenCode` `Kimi Code` `Pi` `MCP` `Obsidian`
+
+## Experiencia reciente
 
 <table>
   <tr>
@@ -54,7 +79,6 @@ Interfaces de producto con React, Vite, TypeScript y Next.js, priorizando veloci
     </td>
   </tr>
 </table>
-
 <table>
   <tr>
     <td width="22"><strong>▹</strong></td>
@@ -65,7 +89,6 @@ Interfaces de producto con React, Vite, TypeScript y Next.js, priorizando veloci
     </td>
   </tr>
 </table>
-
 <table>
   <tr>
     <td width="22"><strong>▹</strong></td>
@@ -81,10 +104,11 @@ Interfaces de producto con React, Vite, TypeScript y Next.js, priorizando veloci
 
 | Proyecto | Aporte principal | Stack | Links |
 | --- | --- | --- | --- |
-| **R3.chat** | Implementé arquitectura full-stack con React, NestJS, PostgreSQL, WebSockets, OAuth con Google/GitHub y configuración de seguridad con Cloudflare. | React, NestJS, PostgreSQL | [Demo](https://r3chat.r0lm0.dev/) |
-| **Handyman Proforma** | Implementé un flujo privado con Next.js, Auth.js, Prisma y exportación PDF para generar cotizaciones claras, reutilizables y listas para negocio real. | Next.js, TypeScript, Prisma, Auth.js | [Demo](https://handyman-proforma.vercel.app/) · [Repo](https://github.com/R0LM0/handyman-proforma) |
-| **VEO Landing** | Diseñé una experiencia clara y mobile-first para presentar el proyecto de mi esposa con identidad visual cuidada, navegación simple y despliegue en dominio propio. | Next.js, TypeScript, Tailwind CSS, Radix UI | [Demo](https://veo.r0lm0.dev/) · [Repo](https://github.com/R0LM0/veo-next) |
+| **SOMM** | Construí un wizard interactivo de configuración, gráfico calidad/precio en consola con frontera de Pareto, estimación de costos mensuales por agente y exportación segura de configuración. | Go, MCP, OpenRouter, OpenCode | [Repo](https://github.com/R0LM0/somm) |
 | **Consulting Report** | Implementé autenticación con Auth.js, persistencia con Prisma + PostgreSQL y generación documental con docxtemplater y ExcelJS, desplegado en dominio propio. | Next.js, TypeScript, Prisma, PostgreSQL | [Demo](https://report.r0lm0.dev/) · [Repo](https://github.com/R0LM0/consulting-report) |
+| **R3.chat** | Implementé arquitectura full-stack con React, NestJS, PostgreSQL, WebSockets, OAuth con Google/GitHub y configuración de seguridad con Cloudflare. | React, NestJS, PostgreSQL | [Demo](https://r3chat.r0lm0.dev/) |
+| **Biblioteca Académica** | Apliqué reglas de negocio como ISBN y códigos de ejemplar únicos, límite de 3 préstamos activos y transacciones atómicas de préstamo/devolución, con tests en Vitest. | Next.js, TypeScript, Prisma, PostgreSQL | [Demo](https://biblioteca.r0lm0.dev/) · [Repo](https://github.com/R0LM0/sistema-gestion-biblioteca-academica) |
+| **AquaSync** | Permitió recolectar datos catastrales, capturar imágenes asociadas y seguir operando incluso con conectividad limitada. | Flutter, REST API, Offline Sync | — |
 
 ## Contacto
 
@@ -92,6 +116,6 @@ Interfaces de producto con React, Vite, TypeScript y Next.js, priorizando veloci
 - **LinkedIn:** https://www.linkedin.com/in/lenin-gilberto-osorio-martinez-680481324/
 - **GitHub:** https://github.com/R0LM0
 - **Email:** rolmo33@yahoo.es
-- **CV:** https://r0lm0.dev/documents/lenin-osorio-cv-2026.pdf
+- **CV:** https://r0lm0.dev/cv
 
 > Code is like humor. When you have to explain it, it's bad.

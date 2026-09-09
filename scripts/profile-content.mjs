@@ -8,6 +8,7 @@ const skillIconMap = {
   Angular: "angular",
   TypeScript: "ts",
   Vite: "vite",
+  "Next.js": "nextjs",
   "Tailwind CSS": "tailwind",
   HTML: "html",
   CSS: "css",
@@ -21,7 +22,6 @@ const skillIconMap = {
   "REST APIs": "postman",
   PostgreSQL: "postgres",
   MySQL: "mysql",
-  "SQL Server": "sqlite",
   Cloudflare: "cloudflare",
   Docker: "docker",
   Git: "git",
@@ -31,8 +31,11 @@ const skillIconMap = {
   "Auth.js": "nextjs",
   "Responsive Design": "figma",
   Flutter: "flutter",
+  Dart: "dart",
+  Android: "androidstudio",
   "Offline Sync": "firebase",
   Obsidian: "obsidian",
+  Linux: "linux",
 };
 
 const typingLines = githubProfile.typingLines ?? [
@@ -50,6 +53,14 @@ const featuredFocus = githubProfile.featuredFocus ?? [
 const githubSummary =
   githubProfile.summary ??
   "Full-Stack Engineer con experiencia en .NET, sistemas backend escalables, aplicaciones de negocio y plataformas geoespaciales, construyendo software confiable para entornos reales.";
+
+const snapshotItems = githubProfile.snapshot ?? [
+  "Especializado en .NET, backend escalable y software de negocio en producción.",
+  "Experiencia entregando REST APIs, frontend de operaciones y soluciones para sector público y privado.",
+  "Cómodo modernizando sistemas legacy, afinando rendimiento y resolviendo autenticación, seguridad y diseño de datos.",
+];
+
+const featuredProjects = githubProfile.featuredProjects ?? [];
 
 function uniq(items) {
   return [...new Set(items)];
@@ -74,13 +85,20 @@ function badge(label, logo, href, color = "111827", logoColor = "white") {
 function skillIcons(items) {
   const icons = uniq(items.map((item) => skillIconMap[item]).filter(Boolean));
 
-  return icons.length
+  // Con uno o dos iconos la fila se ve desbalanceada frente a grupos completos.
+  return icons.length >= 3
     ? `https://skillicons.dev/icons?i=${icons.join(",")}&theme=dark`
     : null;
 }
 
-function topProjects(limit = 4) {
-  return projects.slice(0, limit);
+function topProjects(limit = featuredProjects.length || 4) {
+  const selected = featuredProjects.length
+    ? featuredProjects
+        .map((title) => projects.find((project) => project.title === title))
+        .filter(Boolean)
+    : projects;
+
+  return selected.slice(0, limit);
 }
 
 function topExperience(limit = 3) {
@@ -90,12 +108,13 @@ function topExperience(limit = 3) {
 function buildProjectTableRows() {
   return topProjects()
     .map((project) => {
-      const links = [
-        project.href ? `[Demo](${project.href})` : "—",
-        project.repo ? `[Repo](${project.repo})` : null,
-      ]
-        .filter(Boolean)
-        .join(" · ");
+      const links =
+        [
+          project.href ? `[Demo](${project.href})` : null,
+          project.repo ? `[Repo](${project.repo})` : null,
+        ]
+          .filter(Boolean)
+          .join(" · ") || "—";
 
       const summary = project.outcome ?? project.description;
       const stack = project.stack.slice(0, 4).join(", ");
@@ -108,8 +127,7 @@ function buildProjectTableRows() {
 function buildExperienceCards() {
   return topExperience()
     .map(
-      (item) => `
-<table>
+      (item) => `<table>
   <tr>
     <td width="22"><strong>▹</strong></td>
     <td>
@@ -121,10 +139,6 @@ function buildExperienceCards() {
 </table>`,
     )
     .join("\n");
-}
-
-function buildCategory(title) {
-  return skillGroups.find((group) => group.title === title);
 }
 
 function buildCategoryBlock(group) {
@@ -151,23 +165,14 @@ export function buildGithubProfileReadme() {
     .map((line) => encodeURIComponent(line))
     .join(";")}`;
 
-  const snapshotItems = [
-    "Especializado en .NET, backend escalable y software de negocio en producción.",
-    "Experiencia entregando REST APIs, frontend de operaciones y soluciones para sector público y privado.",
-    "Cómodo modernizando sistemas legacy, afinando rendimiento y resolviendo autenticación, seguridad y diseño de datos.",
-  ];
-
+  // Markdown no se interpreta dentro de <td>: usar HTML para que GitHub lo renderice.
   const currentFocus = [
-    `**Enfoque:** ${profile.focus.join(" · ")}`,
-    `**Aprendiendo:** ${profile.currentlyLearning.join(" · ")}`,
-    `**Preguntame sobre:** ${profile.askMeAbout.join(" · ")}`,
+    `<strong>Enfoque:</strong> ${profile.focus.join(" · ")}`,
+    `<strong>Aprendiendo:</strong> ${profile.currentlyLearning.join(" · ")}`,
+    `<strong>Preguntame sobre:</strong> ${profile.askMeAbout.join(" · ")}`,
   ];
 
-  const skillBlocks = [
-    buildCategoryBlock(buildCategory("Frontend")),
-    buildCategoryBlock(buildCategory("Backend")),
-    buildCategoryBlock(buildCategory("Data & Infra")),
-  ].filter(Boolean);
+  const skillBlocks = skillGroups.map(buildCategoryBlock).filter(Boolean);
 
   return `<!-- Generated from porfolio.dev source -->
 <div align="center">
@@ -220,7 +225,7 @@ ${buildProjectTableRows()}
 - **LinkedIn:** ${profile.linkedinUrl}
 - **GitHub:** ${profile.githubUrl}
 - **Email:** ${profile.email}
-- **CV:** ${profile.portfolioUrl}${profile.resumeUrl}
+- **CV:** ${profile.portfolioUrl}/cv
 
 > ${profile.funFact}
 `;

@@ -6,7 +6,7 @@
 
 ## About
 
-Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Flujo de trabajo asistido por IA con Kimi Code, OpenCode y servidores MCP propios. Trabajo con criterio técnico, rendimiento y mantenimiento a largo plazo para construir productos claros, confiables y bien resueltos. Trabajo desde Managua, Nicaragua, con foco en calidad, arquitectura, APIs y experiencia de usuario.
+Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Construyo mi propio tooling para agentes de IA — servidores MCP en Go y memoria persistente — y trabajo con Claude Code, OpenCode y Pi. Trabajo con criterio técnico, rendimiento y mantenimiento a largo plazo para construir productos claros, confiables y bien resueltos. Trabajo desde Managua, Nicaragua, con foco en calidad, arquitectura, APIs y experiencia de usuario.
 
 ## Short summary
 
@@ -46,6 +46,8 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 - Flutter
 - NestJS
 - .NET
+- Go
+- MCP
 - Astro
 - Tailwind CSS
 - HTML
@@ -60,16 +62,16 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 - JWT
 - Cookies
 - REST APIs
-- Go
 - PostgreSQL
 - Docker
 - Cloudflare
 - Git
 - CI/CD
 - WebSockets
-- Kimi Code
+- Claude Code
 - OpenCode
-- MCP
+- Kimi Code
+- Pi
 - Obsidian
 
 ## Suggested links

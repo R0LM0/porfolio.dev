@@ -123,7 +123,7 @@ export const cv: Record<CvLang, CvData> = {
       },
       {
         title: "Herramientas IA",
-        items: ["Kimi Code", "OpenCode", "MCP", "Obsidian"],
+        items: ["Claude Code", "OpenCode", "Kimi Code", "Pi", "MCP", "Obsidian"],
       },
     ],
     experience: [
@@ -258,7 +258,7 @@ export const cv: Record<CvLang, CvData> = {
       },
       {
         title: "AI Tooling",
-        items: ["Kimi Code", "OpenCode", "MCP", "Obsidian"],
+        items: ["Claude Code", "OpenCode", "Kimi Code", "Pi", "MCP", "Obsidian"],
       },
     ],
     experience: [
