@@ -1,5 +1,6 @@
 ---
 import { site } from "@/data/portfolio";
+import { STUDIO_URL } from "@/env";
 
 const currentYear = new Date().getFullYear();
 ---
@@ -22,8 +23,13 @@ const currentYear = new Date().getFullYear();
         <a href="/#skills" class="hover:underline me-4 md:me-6">Skills</a>
       </li>
       <li>
-        <a id="contacto" href="/#contact" class="hover:underline"
+        <a id="contacto" href="/#contact" class="hover:underline me-4 md:me-6"
           >Contacto</a
+        >
+      </li>
+      <li>
+        <a href={STUDIO_URL} target="_blank" rel="noopener noreferrer" class="hover:underline"
+          >Estudio</a
         >
       </li>
     </ul>
