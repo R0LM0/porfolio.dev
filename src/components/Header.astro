@@ -10,17 +10,28 @@ import { navigation } from "@/data/portfolio";
     class="flex px-3 text-sm font-medium rounded-full text-gray-200 justify-center items-center"
   >
     {
-      navigation.map((link) => (
-        <a
-          class="relative block px-2 py-2 transition hover:text-accent"
-          aria-label={link.label.toLowerCase()}
-          data-section={link.href.includes("#") ? link.href.split("#")[1] : undefined}
-          href={link.href}
-        >
-          {link.label}
-        </a>
-      ))
-    }
+    [
+      <a
+        href="/#home"
+        class="relative block px-2 py-2 font-mono text-base font-bold"
+        aria-label="Inicio"
+      >
+        <span class="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">{"<R0>"}</span>
+      </a>,
+    ]
+      .concat(
+        navigation.map((link) => (
+          <a
+            class="relative block px-2 py-2 transition hover:text-accent"
+            aria-label={link.label.toLowerCase()}
+            data-section={link.href.includes("#") ? link.href.split("#")[1] : undefined}
+            href={link.href}
+          >
+            {link.label}
+          </a>
+        ))
+      )
+  }
   </nav>
 </header>
 
