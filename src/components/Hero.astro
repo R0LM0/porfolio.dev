@@ -7,6 +7,9 @@ import LinkIcon from "@/components/icons/Link.astro";
 import MailIcon from "@/components/icons/Mail.astro";
 import SocialPill from "@/components/SocialPill.astro";
 import { site } from "@/data/portfolio";
+import { STUDIO_URL } from "@/env";
+
+const studioHost = new URL(STUDIO_URL).hostname;
 ---
 
 <div class="relative z-10 max-w-2xl">
@@ -26,12 +29,12 @@ import { site } from "@/data/portfolio";
       />
     </div>
     <a
-      href={site.linkedinUrl}
+      href={`${STUDIO_URL}#contacto`}
       target="_blank"
       rel="noopener"
       class="flex items-center transition md:justify-center md:hover:scale-105"
     >
-      <Badge>{site.availabilityLabel}</Badge>
+      <Badge>{`Disponible · Estudio ${studioHost}`}</Badge>
     </a>
   </div>
   <h1
@@ -52,6 +55,10 @@ import { site } from "@/data/portfolio";
     <SocialPill href="/#contact">
       <MailIcon class="size-4" />
       Contactame
+    </SocialPill>
+    <SocialPill href={STUDIO_URL}>
+      <LinkIcon class="size-4" />
+      Ver mi estudio
     </SocialPill>
     <SocialPill href={site.linkedinUrl}>
       <LinkedInIcon class="size-4" />

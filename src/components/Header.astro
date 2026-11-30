@@ -1,5 +1,6 @@
 ---
 import { navigation } from "@/data/portfolio";
+import { STUDIO_URL } from "@/env";
 ---
 
 <header
@@ -29,7 +30,17 @@ import { navigation } from "@/data/portfolio";
           >
             {link.label}
           </a>
-        ))
+        )),
+        [
+          <a
+            href={STUDIO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="relative block px-2 py-2 transition hover:text-accent"
+          >
+            Estudio
+          </a>,
+        ]
       )
   }
   </nav>
