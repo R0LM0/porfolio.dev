@@ -17,3 +17,4 @@ function requiredEnvUrl(name: string): string {
 }
 
 export const STUDIO_URL = requiredEnvUrl("STUDIO_URL");
+export const LAVKA_URL = requiredEnvUrl("LAVKA_URL");

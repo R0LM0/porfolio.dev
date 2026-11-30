@@ -1,4 +1,5 @@
 import source from "./profile-source.json";
+import { LAVKA_URL } from "@/env";
 
 export interface NavItem {
   label: string;
@@ -94,5 +95,21 @@ export const site = {
 export const navigation: NavItem[] = data.navigation;
 export const socialLinks: SocialLink[] = data.socialLinks;
 export const experience: ExperienceItem[] = data.experience;
-export const projects: ProjectItem[] = data.projects;
+
+/**
+ * Featured project, resolved at build time so the URL is never versioned.
+ * Description is intentional: no metrics or client names.
+ */
+const lavka: ProjectItem = {
+	title: "Lavka",
+	period: "2025",
+	description: "Sistema para pulperías y distribuidoras, app de escritorio.",
+	outcome: "Producto propio del estudio: diseño, desarrollo y mantenimiento continuo.",
+	stack: ["App de escritorio"],
+	href: LAVKA_URL,
+	image: "/images/projects/lavka-preview.png",
+	imageAlt: "Vista de Lavka, sistema para pulperías y distribuidoras",
+};
+
+export const projects: ProjectItem[] = [lavka, ...data.projects];
 export const skillGroups: SkillGroup[] = data.skillGroups;
