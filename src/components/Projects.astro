@@ -30,16 +30,16 @@ const moreProjects = projects.slice(3);
             isRasterPreview(image) ? (
               <a
                 aria-label={`Abrir preview de ${title}`}
-                class="project-mockup block overflow-hidden rounded-[1.35rem] border border-slate-200/80 bg-[#0b0b0f] shadow-[0_18px_50px_-30px_rgba(15,23,42,0.42)] dark:border-white/10 dark:shadow-[0_18px_50px_-30px_rgba(2,6,23,0.88)]"
+                class="project-mockup block overflow-hidden rounded-[1.35rem] border border-white/10 bg-[#0b0b0f] shadow-[0_18px_50px_-30px_rgba(2,6,23,0.88)]"
                 href={href ?? image}
                 rel="noopener noreferrer"
                 target="_blank"
               >
                 <div class="flex items-center justify-between border-b border-white/10 bg-white/5 px-4 py-3 text-xs font-medium text-white/70">
                   <div class="flex items-center gap-2" aria-hidden="true">
-                    <span class="size-2.5 rounded-full bg-rose-400/90"></span>
-                    <span class="size-2.5 rounded-full bg-amber-300/90"></span>
-                    <span class="size-2.5 rounded-full bg-emerald-400/90"></span>
+                    <span class="size-2.5 rounded-full bg-accent/80"></span>
+                    <span class="size-2.5 rounded-full bg-primary/80"></span>
+                    <span class="size-2.5 rounded-full bg-white/30"></span>
                   </div>
                   <span class="truncate">{getPreviewLabel(href, title)}</span>
                   <span class="live-badge text-[11px] uppercase tracking-[0.24em] text-white/45">Live</span>
@@ -56,7 +56,7 @@ const moreProjects = projects.slice(3);
                 />
               </a>
             ) : (
-              <div class="project-mockup overflow-hidden rounded-[1.35rem] border border-slate-200 bg-white shadow-[0_18px_50px_-30px_rgba(15,23,42,0.18)] dark:border-white/10 dark:bg-slate-950 dark:shadow-[0_18px_50px_-30px_rgba(2,6,23,0.72)]">
+              <div class="project-mockup overflow-hidden rounded-[1.35rem] border border-white/10 bg-surface shadow-[0_18px_50px_-30px_rgba(2,6,23,0.72)]">
                 <Image
                   alt={imageAlt}
                   class="h-56 w-full object-cover object-center sm:h-[22rem]"
@@ -72,16 +72,16 @@ const moreProjects = projects.slice(3);
         </div>
 
         <div class="w-full md:w-1/2 md:max-w-lg">
-          <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100">
+          <h3 class="text-2xl font-bold text-gray-100">
             {title}
           </h3>
-          <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">{stack.slice(0, 3).join(" · ")}</p>
+          <p class="mt-1 font-mono text-xs text-gray-400">{stack.slice(0, 3).join(" · ")}</p>
           <div class="flex flex-wrap mt-2">
             <ul class="flex flex-row mb-2 gap-x-2 flex-wrap gap-y-2">
               {stack.slice(0, 3).map((tag) => (
                 <li>
                   <span
-                    class="flex gap-x-2 rounded-full text-xs bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-white py-1 px-2 border border-gray-200 dark:border-gray-700"
+                    class="flex gap-x-2 rounded-full font-mono text-xs bg-white/5 text-slate-200 py-1 px-2 border border-white/10"
                   >
                     {tag}
                   </span>
@@ -89,7 +89,7 @@ const moreProjects = projects.slice(3);
               ))}
             </ul>
 
-            <div class="mt-2 text-gray-700 dark:text-gray-400">
+            <div class="mt-2 text-gray-400">
               <p>{description}</p>
               <p class="mt-3">{outcome}</p>
             </div>
@@ -118,20 +118,20 @@ const moreProjects = projects.slice(3);
   moreProjects.length > 0 && (
     <div class="mt-16 grid gap-6 md:grid-cols-2">
       {moreProjects.map(({ image, imageAlt, title, description, stack, href, repo }) => (
-        <article class="project-card project-card-compact flex flex-col overflow-hidden rounded-[1.35rem] border border-slate-200/80 bg-white/70 shadow-[0_18px_50px_-30px_rgba(15,23,42,0.35)] dark:border-white/10 dark:bg-slate-950/70 dark:shadow-[0_18px_50px_-30px_rgba(2,6,23,0.8)]">
+        <article class="project-card project-card-compact flex flex-col overflow-hidden rounded-[1.35rem] border border-white/10 bg-surface/70 shadow-[0_18px_50px_-30px_rgba(2,6,23,0.8)]">
           {isRasterPreview(image) ? (
             <a
               aria-label={`Abrir preview de ${title}`}
-              class="project-mockup block overflow-hidden border-b border-slate-200/80 bg-[#0b0b0f] dark:border-white/10"
+              class="project-mockup block overflow-hidden border-b border-white/10 bg-[#0b0b0f]"
               href={href ?? image}
               rel="noopener noreferrer"
               target="_blank"
             >
               <div class="flex items-center justify-between border-b border-white/10 bg-white/5 px-4 py-2.5 text-xs font-medium text-white/70">
                 <div class="flex items-center gap-2" aria-hidden="true">
-                  <span class="size-2 rounded-full bg-rose-400/90"></span>
-                  <span class="size-2 rounded-full bg-amber-300/90"></span>
-                  <span class="size-2 rounded-full bg-emerald-400/90"></span>
+                  <span class="size-2 rounded-full bg-accent/80"></span>
+                  <span class="size-2 rounded-full bg-primary/80"></span>
+                  <span class="size-2 rounded-full bg-white/30"></span>
                 </div>
                 <span class="truncate">{getPreviewLabel(href, title)}</span>
                 <span class="live-badge text-[10px] uppercase tracking-[0.24em] text-white/45">Live</span>
@@ -147,7 +147,7 @@ const moreProjects = projects.slice(3);
               />
             </a>
           ) : (
-            <div class="project-mockup overflow-hidden border-b border-slate-200/80 dark:border-white/10">
+            <div class="project-mockup overflow-hidden border-b border-white/10">
               <Image
                 alt={imageAlt}
                 class="h-44 w-full object-cover object-center"
@@ -161,9 +161,9 @@ const moreProjects = projects.slice(3);
           )}
 
           <div class="flex flex-1 flex-col p-5">
-            <h3 class="text-lg font-bold text-gray-800 dark:text-gray-100">{title}</h3>
-            <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">{stack.slice(0, 3).join(" · ")}</p>
-            <p class="mt-2 flex-1 text-sm leading-6 text-gray-700 dark:text-gray-400">{description}</p>
+            <h3 class="text-lg font-bold text-gray-100">{title}</h3>
+            <p class="mt-1 font-mono text-xs text-gray-400">{stack.slice(0, 3).join(" · ")}</p>
+            <p class="mt-2 flex-1 text-sm leading-6 text-gray-400">{description}</p>
             <footer class="mt-4 flex items-center gap-x-3">
               {repo && (
                 <LinkButton href={repo}>
@@ -214,10 +214,6 @@ const moreProjects = projects.slice(3);
 
   .project-mockup:hover {
     transform: translateY(-4px);
-    box-shadow: 0 26px 60px -28px rgba(15, 23, 42, 0.5);
-  }
-
-  :global(.dark) .project-mockup:hover {
     box-shadow: 0 26px 60px -28px rgba(2, 6, 23, 0.95);
   }
 

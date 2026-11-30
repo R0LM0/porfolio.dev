@@ -11,14 +11,20 @@ import { site } from "@/data/portfolio";
 
 <div class="relative z-10 max-w-2xl">
   <div class="flex gap-4 mb-4">
-    <Image
-      class="rounded-full shadow-lg size-16 object-cover"
-      src="/images/profile/avatar.jpg"
-      alt={site.shortName}
-      width={128}
-      height={128}
-      loading="eager"
-    />
+    <div class="relative">
+      <div
+        class="absolute -inset-2 rounded-full bg-gradient-to-tr from-primary/60 via-primary/25 to-accent/60 blur-lg"
+        aria-hidden="true"
+      ></div>
+      <Image
+        class="relative rounded-full size-16 object-cover"
+        src="/images/profile/avatar.jpg"
+        alt={site.shortName}
+        width={128}
+        height={128}
+        loading="eager"
+      />
+    </div>
     <a
       href={site.linkedinUrl}
       target="_blank"
@@ -29,15 +35,15 @@ import { site } from "@/data/portfolio";
     </a>
   </div>
   <h1
-    class="text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl dark:text-white"
+    class="text-4xl font-bold tracking-tight text-white sm:text-5xl"
   >
     Hey, soy {site.brand}
   </h1>
-  <p class="mt-2 text-sm font-medium uppercase tracking-[0.35em] text-slate-500 dark:text-slate-400">
+  <p class="mt-2 font-mono text-sm font-medium uppercase tracking-[0.35em] text-slate-400">
     Lenin Osorio
   </p>
   <p
-    class="mt-6 text-xl text-gray-800 dark:[&>strong]:text-yellow-200 [&>strong]:text-yellow-500 [&>strong]:font-semibold dark:text-gray-300"
+    class="mt-6 text-xl text-gray-300 [&>strong]:text-primary [&>strong]:font-semibold"
   >
     <strong>{site.role}</strong> desde {site.location}. {site.heroDescription}
     {` `}{site.heroHighlight}

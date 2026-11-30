@@ -12,20 +12,20 @@ interface Props {
 const { data } = Astro.props;
 
 const sectionTitle =
-  "cv-title mb-3 border-b border-slate-300 pb-1 text-xs font-bold uppercase tracking-[0.2em] text-slate-500";
+  "cv-title mb-3 border-b border-slate-300 pb-1 font-mono text-xs font-bold uppercase tracking-[0.2em] text-slate-500";
 ---
 
 <article
   class="mx-auto w-full max-w-4xl overflow-hidden bg-white shadow-xl ring-1 ring-slate-900/10 sm:rounded-xl print:max-w-none print:rounded-none print:shadow-none print:ring-0"
 >
   <header
-    class="bg-slate-900 px-8 py-10 text-white print:border-b-2 print:border-slate-300 print:bg-white print:pb-4 print:pt-0 print:text-slate-900"
+    class="bg-surface px-8 py-10 text-white print:border-b-2 print:border-slate-300 print:bg-white print:pb-4 print:pt-0 print:text-slate-900"
   >
     <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
       {data.header.name}
     </h1>
     <p
-      class="mt-2 text-sm font-semibold uppercase tracking-[0.25em] text-amber-400 print:text-slate-700"
+      class="mt-2 text-sm font-semibold uppercase tracking-[0.25em] text-accent print:text-slate-700"
     >
       {data.header.role}
     </p>
@@ -49,7 +49,7 @@ const sectionTitle =
             <MailIcon class="size-4 shrink-0 text-slate-500" />
             <a
               href={`mailto:${data.contact.email}`}
-              class="break-all transition hover:text-amber-600"
+              class="break-all transition hover:text-primary-strong"
             >
               {data.contact.email}
             </a>
@@ -68,7 +68,7 @@ const sectionTitle =
               href={data.contact.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              class="break-all transition hover:text-amber-600"
+              class="break-all transition hover:text-primary-strong"
             >
               {data.contact.linkedinLabel}
             </a>
@@ -79,7 +79,7 @@ const sectionTitle =
               href={data.contact.github}
               target="_blank"
               rel="noopener noreferrer"
-              class="break-all transition hover:text-amber-600"
+              class="break-all transition hover:text-primary-strong"
             >
               {data.contact.githubLabel}
             </a>
@@ -90,7 +90,7 @@ const sectionTitle =
               href={data.contact.portfolio}
               target="_blank"
               rel="noopener noreferrer"
-              class="break-all transition hover:text-amber-600"
+              class="break-all transition hover:text-primary-strong"
             >
               {data.contact.portfolioLabel}
             </a>
@@ -135,7 +135,7 @@ const sectionTitle =
                       {` — ${job.company}`}
                     </span>
                   </h3>
-                  <span class="text-xs font-semibold uppercase tracking-wide text-amber-600 print:text-slate-600">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-primary-strong print:text-slate-600">
                     {job.period}
                   </span>
                 </div>
@@ -171,7 +171,7 @@ const sectionTitle =
                         href={project.href ?? project.repo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="transition hover:text-amber-600"
+                        class="transition hover:text-primary-strong"
                       >
                         {project.title}
                       </a>
@@ -179,7 +179,7 @@ const sectionTitle =
                       project.title
                     )}
                   </h3>
-                  <span class="text-xs font-semibold uppercase tracking-wide text-amber-600 print:text-slate-600">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-primary-strong print:text-slate-600">
                     {project.period}
                   </span>
                 </div>
@@ -207,7 +207,7 @@ const sectionTitle =
               <div class="cv-entry">
                 <div class="flex flex-wrap items-baseline justify-between gap-x-4">
                   <h3 class="text-base font-bold text-slate-900">{edu.title}</h3>
-                  <span class="text-xs font-semibold uppercase tracking-wide text-amber-600 print:text-slate-600">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-primary-strong print:text-slate-600">
                     {edu.period}
                   </span>
                 </div>

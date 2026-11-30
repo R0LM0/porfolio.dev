@@ -17,21 +17,12 @@
   const MOUSE_LINK_DISTANCE = 170;
   const MAX_SPEED = 0.35;
 
-  const PALETTES = {
-    light: {
-      node: "rgba(15, 23, 42, 0.35)",
-      accentNode: "rgba(217, 119, 6, 0.55)",
-      lineRGB: "100, 116, 139",
-      accentLineRGB: "217, 119, 6",
-      lineAlpha: 0.28,
-    },
-    dark: {
-      node: "rgba(148, 163, 184, 0.45)",
-      accentNode: "rgba(251, 191, 36, 0.6)",
-      lineRGB: "148, 163, 184",
-      accentLineRGB: "251, 191, 36",
-      lineAlpha: 0.22,
-    },
+  const PALETTE = {
+    node: "rgba(148, 163, 184, 0.45)",
+    accentNode: "rgba(139, 92, 246, 0.6)",
+    lineRGB: "148, 163, 184",
+    accentLineRGB: "34, 245, 225",
+    lineAlpha: 0.22,
   };
 
   interface NetworkNode {
@@ -63,10 +54,7 @@
     let rafId: number | null = null;
     let running = false;
     let inView = true;
-    let isDark = document.documentElement.classList.contains("dark");
     const mouse = { x: -9999, y: -9999 };
-
-    const palette = () => (isDark ? PALETTES.dark : PALETTES.light);
 
     const nodeCount = (): number =>
       Math.min(
@@ -90,7 +78,7 @@
     }
 
     function drawFrame(move: boolean): void {
-      const p = palette();
+      const p = PALETTE;
       ctx.clearRect(0, 0, width, height);
 
       if (move) {
@@ -211,15 +199,6 @@
     });
     visibilityObserver.observe(canvas);
 
-    const themeObserver = new MutationObserver(() => {
-      isDark = document.documentElement.classList.contains("dark");
-      if (reducedMotion.matches) drawFrame(false);
-    });
-    themeObserver.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["class"],
-    });
-
     window.addEventListener("resize", onResize);
     window.addEventListener("pointermove", onPointerMove, { passive: true });
     document.documentElement.addEventListener("pointerleave", onPointerLeave);
@@ -233,7 +212,6 @@
       stop();
       window.clearTimeout(resizeTimer);
       visibilityObserver.disconnect();
-      themeObserver.disconnect();
       window.removeEventListener("resize", onResize);
       window.removeEventListener("pointermove", onPointerMove);
       document.documentElement.removeEventListener("pointerleave", onPointerLeave);

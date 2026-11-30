@@ -1,5 +1,6 @@
 ---
-import "@fontsource-variable/onest";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/jetbrains-mono";
 import "@/styles/global.css";
 
 import CvDocument from "@/components/cv/CvDocument.astro";
@@ -24,16 +25,16 @@ const en = cv.en;
     <meta name="darkreader-lock" />
   </head>
 
-  <body class="bg-slate-200/70 px-4 py-8 text-slate-900 print:bg-white print:p-0">
+  <body class="bg-base px-4 py-8 text-ink print:bg-white print:p-0">
     <header
-      class="sticky top-0 z-50 -mx-4 -mt-8 mb-6 border-b border-slate-200 bg-white/85 backdrop-blur print:hidden"
+      class="sticky top-0 z-50 -mx-4 -mt-8 mb-6 border-b border-white/10 bg-surface/85 backdrop-blur print:hidden"
     >
       <div
         class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3"
       >
         <a
           href="/"
-          class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 transition hover:text-slate-900"
+          class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-400 transition hover:text-ink"
         >
           <span aria-hidden="true">←</span>
           <span data-lang-label="es">Volver al inicio</span>
@@ -41,7 +42,7 @@ const en = cv.en;
         </a>
         <div class="flex flex-wrap items-center gap-2">
           <div
-            class="flex items-center rounded-full border border-slate-300 bg-white p-0.5 text-xs font-semibold"
+            class="flex items-center rounded-full border border-white/15 bg-white/5 p-0.5 text-xs font-semibold"
             role="group"
             aria-label="Idioma / Language"
           >
@@ -49,7 +50,7 @@ const en = cv.en;
               type="button"
               data-lang-toggle="es"
               aria-pressed="true"
-              class="rounded-full bg-slate-900 px-3 py-1 text-white transition"
+              class="rounded-full bg-primary px-3 py-1 text-white transition"
             >
               ES
             </button>
@@ -57,7 +58,7 @@ const en = cv.en;
               type="button"
               data-lang-toggle="en"
               aria-pressed="false"
-              class="rounded-full px-3 py-1 text-slate-600 transition"
+              class="rounded-full px-3 py-1 text-slate-300 transition"
             >
               EN
             </button>
@@ -65,7 +66,7 @@ const en = cv.en;
           <a
             href={site.resumeUrl}
             download={site.resumeFileName}
-            class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-slate-400 hover:text-slate-900"
+            class="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-white/30 hover:text-ink"
           >
             <DownloadIcon class="size-3.5" />
             <span data-lang-label="es">Descargar PDF</span>
@@ -74,7 +75,7 @@ const en = cv.en;
           <button
             type="button"
             data-print-btn
-            class="inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-700"
+            class="inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-primary-strong"
           >
             <span data-lang-label="es">Imprimir / Guardar PDF</span>
             <span data-lang-label="en" class="hidden">Print / Save PDF</span>
@@ -119,9 +120,9 @@ const en = cv.en;
             .forEach(function (btn) {
               var active = btn.getAttribute("data-lang-toggle") === lang;
               btn.setAttribute("aria-pressed", active ? "true" : "false");
-              btn.classList.toggle("bg-slate-900", active);
+              btn.classList.toggle("bg-primary", active);
               btn.classList.toggle("text-white", active);
-              btn.classList.toggle("text-slate-600", !active);
+              btn.classList.toggle("text-slate-300", !active);
             });
 
           try {
@@ -151,7 +152,7 @@ const en = cv.en;
 
     <style is:global>
       html {
-        font-family: "Onest Variable", system-ui, sans-serif;
+        font-family: "Inter Variable", system-ui, sans-serif;
       }
 
       @media print {
