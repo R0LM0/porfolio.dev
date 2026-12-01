@@ -200,13 +200,6 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Tauri 2","Rust","TypeScript","Web Audio API"],
       },
       {
-        title: "KiroDraw",
-        period: "2026",
-        description:
-          "App de dibujo animado con motor Canvas 2D propio, capas y exportación a PNG, GIF y WebM, empaquetada con Tauri.",
-        stack: ["Tauri","React","TypeScript","Canvas 2D"],
-      },
-      {
         title: "API de encuestas de campo (Go)",
         period: "2026",
         description:
@@ -365,13 +358,6 @@ export const cv: Record<CvLang, CvData> = {
         description:
           "Desktop music player built with Tauri v2: YouTube audio, synced lyrics with translation and a real-time waveform visualizer driven by the actual audio (Web Audio API), with signed updates.",
         stack: ["Tauri 2","Rust","TypeScript","Web Audio API"],
-      },
-      {
-        title: "KiroDraw",
-        period: "2026",
-        description:
-          "Animated drawing app with a custom Canvas 2D engine: brushes, layers, images and PNG/GIF/WebM export, packaged as a desktop app with Tauri.",
-        stack: ["Tauri","React","TypeScript","Canvas 2D"],
       },
       {
         title: "Field Survey API (Go)",
