@@ -26,7 +26,7 @@ export interface ProjectItem {
   title: string;
   period: string;
   description: string;
-  outcome: string;
+  outcome?: string;
   stack: string[];
   href?: string;
   repo?: string;

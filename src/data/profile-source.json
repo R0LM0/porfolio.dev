@@ -243,6 +243,17 @@
       "imageAlt": "Ilustración de la API de encuestas de campo en Go"
     },
     {
+      "title": "Svalka",
+      "period": "2026",
+      "description": "App de escritorio para Windows 11 que analiza el uso de disco y ayuda a limpiarlo. En desarrollo.",
+      "stack": [
+        "Rust",
+        "Windows API"
+      ],
+      "image": "/images/projects/project-svalka.svg",
+      "imageAlt": "Ilustración de Svalka, analizador de uso de disco para Windows 11"
+    },
+    {
       "title": "SOMM",
       "period": "2026",
       "description": "Servidor MCP que recomienda el mejor modelo de IA por rol de agente según las suscripciones reales del usuario, cruzando benchmarks y precios de OpenRouter con OpenCode Go/Zen.",

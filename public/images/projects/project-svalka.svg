@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="gradSvalka" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#gradSvalka)"/>
+  <rect x="100" y="60" width="200" height="150" rx="10" fill="#0a0a0f" opacity="0.9"/>
+  <circle cx="200" cy="135" r="52" fill="#1f2937"/>
+  <path d="M200 135 L200 83 A52 52 0 0 1 247 157 Z" fill="#f97316"/>
+  <path d="M200 135 L247 157 A52 52 0 0 1 168 177 Z" fill="#8b5cf6"/>
+  <circle cx="200" cy="135" r="18" fill="#0a0a0f"/>
+  <text x="200" y="258" font-family="Arial" font-size="18" fill="white" text-anchor="middle" font-weight="bold">Disk usage analyzer</text>
+</svg>
