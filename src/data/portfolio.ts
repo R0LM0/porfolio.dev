@@ -61,6 +61,7 @@ type PortfolioSource = {
     heroDescription: string;
     heroHighlight: string;
     availabilityLabel: string;
+    knowsAbout: string[];
   };
   navigation: NavItem[];
   socialLinks: SocialLink[];
@@ -90,6 +91,7 @@ export const site = {
   heroDescription: data.profile.heroDescription,
   heroHighlight: data.profile.heroHighlight,
   availabilityLabel: data.profile.availabilityLabel,
+  knowsAbout: data.profile.knowsAbout,
 };
 
 export const navigation: NavItem[] = data.navigation;

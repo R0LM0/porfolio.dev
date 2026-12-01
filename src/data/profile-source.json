@@ -42,7 +42,17 @@
     "funFact": "Code is like humor. When you have to explain it, it's bad.",
     "portfolioUrl": "https://about.r0lm0.dev",
     "phone": "+505 75096841",
-    "whatsappUrl": "https://wa.me/50575096841"
+    "whatsappUrl": "https://wa.me/50575096841",
+    "knowsAbout": [
+      ".NET",
+      "Go",
+      "Rust",
+      "Tauri",
+      "Flutter",
+      "Next.js",
+      "NestJS",
+      "PostgreSQL"
+    ]
   },
   "navigation": [
     {
