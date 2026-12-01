@@ -200,6 +200,13 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Tauri 2","Rust","TypeScript","Web Audio API"],
       },
       {
+        title: "KiroDraw",
+        period: "2026",
+        description:
+          "App de dibujo animado con motor Canvas 2D propio, capas y exportación a PNG, GIF y WebM, empaquetada con Tauri.",
+        stack: ["Tauri","React","TypeScript","Canvas 2D"],
+      },
+      {
         title: "API de encuestas de campo (Go)",
         period: "2026",
         description:
@@ -222,15 +229,6 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
         href: "https://biblioteca.r0lm0.dev/",
         repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
-      },
-      {
-        title: "NovaStrike",
-        period: "2025",
-        description:
-          "Shooter espacial web (proyecto universitario) construido con Phaser + React: campaña con niveles y jefes, multiplayer cooperativo en tiempo real con Socket.IO y ranking global con logros.",
-        stack: ["Phaser", "React", "TypeScript", "Socket.IO", "Vite"],
-        href: "https://nova.r0lm0.dev/",
-        repo: "https://github.com/R0LM0/novastrike-web",
       },
     ],
     education: [
@@ -360,6 +358,13 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Tauri 2","Rust","TypeScript","Web Audio API"],
       },
       {
+        title: "KiroDraw",
+        period: "2026",
+        description:
+          "Animated drawing app with a custom Canvas 2D engine, layers and PNG/GIF/WebM export, packaged with Tauri.",
+        stack: ["Tauri","React","TypeScript","Canvas 2D"],
+      },
+      {
         title: "Field Survey API (Go)",
         period: "2026",
         description:
@@ -382,15 +387,6 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
         href: "https://biblioteca.r0lm0.dev/",
         repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
-      },
-      {
-        title: "NovaStrike",
-        period: "2025",
-        description:
-          "Web space shooter (university project) built with Phaser + React: campaign with levels and bosses, real-time co-op multiplayer via Socket.IO and a global leaderboard with achievements.",
-        stack: ["Phaser", "React", "TypeScript", "Socket.IO", "Vite"],
-        href: "https://nova.r0lm0.dev/",
-        repo: "https://github.com/R0LM0/novastrike-web",
       },
     ],
     education: [
