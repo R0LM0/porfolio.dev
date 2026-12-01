@@ -91,7 +91,7 @@ export const cv: Record<CvLang, CvData> = {
       name: site.name,
       role: site.role,
       summary:
-        "Ingeniero de software Full-Stack con base sólida en el ecosistema .NET y trabajo real en Next.js, NestJS, Go y Flutter. Experiencia construyendo y manteniendo software de nivel productivo, incluyendo APIs REST, aplicaciones web y móviles, herramientas de desarrollo y plataformas de negocio para organizaciones del sector público y privado. Sólida formación en arquitectura limpia, optimización de rendimiento, autenticación/autorización y diseño de bases de datos. Cómodo trabajando tanto en modernización de sistemas heredados como en el desarrollo de sistemas nuevos. Desarrollador proactivo y autodidacta, con flujo de trabajo asistido por IA y experiencia colaborando en sistemas operativos reales, entregando soluciones confiables y dando soporte a flujos de negocio críticos en entornos distribuidos.",
+        "Ingeniero de software Full-Stack con base sólida en el ecosistema .NET y trabajo real en Go, Rust y Tauri, Next.js, NestJS y Flutter. Experiencia construyendo y manteniendo software de nivel productivo, incluyendo APIs REST, aplicaciones web y móviles, herramientas de desarrollo y plataformas de negocio para organizaciones del sector público y privado. Sólida formación en arquitectura limpia, optimización de rendimiento, autenticación/autorización y diseño de bases de datos. Cómodo trabajando tanto en modernización de sistemas heredados como en el desarrollo de sistemas nuevos. Desarrollador proactivo y autodidacta, con flujo de trabajo asistido por IA y experiencia colaborando en sistemas operativos reales, entregando soluciones confiables y dando soporte a flujos de negocio críticos en entornos distribuidos.",
     },
     contact: {
       ...contact,
@@ -119,7 +119,11 @@ export const cv: Record<CvLang, CvData> = {
       },
       {
         title: "Backend open source",
-        items: ["NestJS", "Go", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+        items: ["Go", "NestJS", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+      },
+      {
+        title: "Desktop y sistemas",
+        items: ["Tauri 2", "Rust", "Go", "Arquitectura hexagonal", "PostgreSQL", "Sidecar"],
       },
       {
         title: "Herramientas IA",
@@ -182,6 +186,34 @@ export const cv: Record<CvLang, CvData> = {
         repo: "https://github.com/R0LM0/consulting-report",
       },
       {
+        title: "Lavka",
+        period: "2025",
+        description:
+          "POS e inventario para pulperías: app de escritorio con Tauri 2 y React, API local en Go (hexagonal) como sidecar y PostgreSQL.",
+        stack: ["Tauri 2","Rust","Go","React","PostgreSQL"],
+      },
+      {
+        title: "Kiro Music",
+        period: "2026",
+        description:
+          "Reproductor de escritorio con Tauri v2: audio de YouTube, letras sincronizadas y visualizador en tiempo real (Web Audio API).",
+        stack: ["Tauri 2","Rust","TypeScript","Web Audio API"],
+      },
+      {
+        title: "KiroDraw",
+        period: "2026",
+        description:
+          "App de dibujo animado con motor Canvas 2D propio, capas y exportación a PNG, GIF y WebM, empaquetada con Tauri.",
+        stack: ["Tauri","React","TypeScript","Canvas 2D"],
+      },
+      {
+        title: "API de encuestas de campo (Go)",
+        period: "2026",
+        description:
+          "API REST en Go (hexagonal, pgx + sqlc, PostGIS, JWT) para una app Flutter de encuestas offline-first; migrada desde Node/Express.",
+        stack: ["Go","PostgreSQL","PostGIS","sqlc","Flutter"],
+      },
+      {
         title: "SOMM — Model Advisor MCP",
         period: "2026",
         description:
@@ -197,15 +229,6 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
         href: "https://biblioteca.r0lm0.dev/",
         repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
-      },
-      {
-        title: "NovaStrike",
-        period: "2025",
-        description:
-          "Shooter espacial web (proyecto universitario) construido con Phaser + React: campaña con niveles y jefes, multiplayer cooperativo en tiempo real con Socket.IO y ranking global con logros.",
-        stack: ["Phaser", "React", "TypeScript", "Socket.IO", "Vite"],
-        href: "https://nova.r0lm0.dev/",
-        repo: "https://github.com/R0LM0/novastrike-web",
       },
     ],
     education: [
@@ -226,7 +249,7 @@ export const cv: Record<CvLang, CvData> = {
       name: site.name,
       role: site.role,
       summary:
-        "Full-Stack Software Engineer with a strong foundation in the .NET ecosystem and real-world work in Next.js, NestJS, Go and Flutter. Experienced in building and maintaining production-grade software including REST APIs, web and mobile applications, developer tooling and business platforms for both public and private sector organizations. Strong background in clean architecture, performance optimization, authentication/authorization and database design. Comfortable working with legacy modernization as well as new system development. Proactive and self-taught developer with an AI-assisted workflow, experienced in collaborating on real-world operational systems, delivering reliable solutions and supporting critical business workflows in distributed environments.",
+        "Full-Stack Software Engineer with a strong foundation in the .NET ecosystem and real-world work in Go, Rust and Tauri, Next.js, NestJS and Flutter. Experienced in building and maintaining production-grade software including REST APIs, web and mobile applications, developer tooling and business platforms for both public and private sector organizations. Strong background in clean architecture, performance optimization, authentication/authorization and database design. Comfortable working with legacy modernization as well as new system development. Proactive and self-taught developer with an AI-assisted workflow, experienced in collaborating on real-world operational systems, delivering reliable solutions and supporting critical business workflows in distributed environments.",
     },
     contact: {
       ...contact,
@@ -254,7 +277,11 @@ export const cv: Record<CvLang, CvData> = {
       },
       {
         title: "Open-Source Backend",
-        items: ["NestJS", "Go", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+        items: ["Go", "NestJS", "PostgreSQL", "Docker", "Cloudflare", "Git", "CI/CD", "WebSockets"],
+      },
+      {
+        title: "Desktop & Systems",
+        items: ["Tauri 2", "Rust", "Go", "Hexagonal architecture", "PostgreSQL", "Sidecar"],
       },
       {
         title: "AI Tooling",
@@ -317,6 +344,34 @@ export const cv: Record<CvLang, CvData> = {
         repo: "https://github.com/R0LM0/consulting-report",
       },
       {
+        title: "Lavka",
+        period: "2025",
+        description:
+          "POS and inventory system for neighborhood stores and distributors: a desktop app with Tauri 2 and React, a local Go API with hexagonal architecture shipped as a sidecar, and PostgreSQL.",
+        stack: ["Tauri 2","Rust","Go","React","PostgreSQL"],
+      },
+      {
+        title: "Kiro Music",
+        period: "2026",
+        description:
+          "Desktop music player built with Tauri v2: YouTube audio, synced lyrics with translation and a real-time waveform visualizer driven by the actual audio (Web Audio API), with signed updates.",
+        stack: ["Tauri 2","Rust","TypeScript","Web Audio API"],
+      },
+      {
+        title: "KiroDraw",
+        period: "2026",
+        description:
+          "Animated drawing app with a custom Canvas 2D engine, layers and PNG/GIF/WebM export, packaged with Tauri.",
+        stack: ["Tauri","React","TypeScript","Canvas 2D"],
+      },
+      {
+        title: "Field Survey API (Go)",
+        period: "2026",
+        description:
+          "Go REST API with hexagonal architecture (chi, pgx + sqlc, PostgreSQL/PostGIS, JWT, RBAC) for an offline-first Flutter WASH survey app, with sync, OpenAPI docs and Docker deployment; migrated from Node/Express.",
+        stack: ["Go","PostgreSQL","PostGIS","sqlc","Flutter"],
+      },
+      {
         title: "SOMM — Model Advisor MCP",
         period: "2026",
         description:
@@ -332,15 +387,6 @@ export const cv: Record<CvLang, CvData> = {
         stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
         href: "https://biblioteca.r0lm0.dev/",
         repo: "https://github.com/R0LM0/sistema-gestion-biblioteca-academica",
-      },
-      {
-        title: "NovaStrike",
-        period: "2025",
-        description:
-          "Web space shooter (university project) built with Phaser + React: campaign with levels and bosses, real-time co-op multiplayer via Socket.IO and a global leaderboard with achievements.",
-        stack: ["Phaser", "React", "TypeScript", "Socket.IO", "Vite"],
-        href: "https://nova.r0lm0.dev/",
-        repo: "https://github.com/R0LM0/novastrike-web",
       },
     ],
     education: [

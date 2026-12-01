@@ -4,16 +4,16 @@
     "name": "Lenin Gilberto Osorio Martinez",
     "shortName": "Lenin Osorio",
     "role": "Full-Stack Engineer",
-    "headline": "Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter — de APIs a productos completos",
+    "headline": "Full-Stack Engineer: .NET, Go, Rust/Tauri, Next.js/NestJS y Flutter — de APIs a productos completos",
     "location": "Managua, Nicaragua",
     "email": "rolmo33@yahoo.es",
     "linkedinUrl": "https://www.linkedin.com/in/lenin-gilberto-osorio-martinez-680481324/",
     "githubUrl": "https://github.com/R0LM0",
     "resumeUrl": "/documents/lenin-osorio-cv-2026.pdf",
     "resumeFileName": "Lenin-G-Osorio-Martinez-CV-2026.pdf",
-    "title": "Lenin Osorio - Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter",
-    "description": "Portfolio de Lenin Osorio, Full-Stack Engineer con experiencia en .NET, Next.js, NestJS, Go, Flutter y plataformas de negocio en producción.",
-    "heroDescription": "Especializado en .NET y con trabajo real en Next.js, NestJS, Go y Flutter: APIs, frontend, mobile y herramientas de desarrollo, con experiencia en modernización de sistemas y plataformas de negocio en producción.",
+    "title": "Lenin Osorio - Full-Stack Engineer: .NET, Go, Rust/Tauri, Next.js/NestJS y Flutter",
+    "description": "Portfolio de Lenin Osorio, Full-Stack Engineer con experiencia en .NET, Go, Rust, Tauri, Next.js, NestJS, Flutter y plataformas de negocio en producción.",
+    "heroDescription": "Especializado en .NET, Go y apps de escritorio con Rust y Tauri, con trabajo real en Next.js, NestJS y Flutter: APIs, frontend, mobile y herramientas de desarrollo, con experiencia en modernización de sistemas y plataformas de negocio en producción.",
     "heroHighlight": "Trabajo con criterio técnico, rendimiento y mantenimiento a largo plazo para construir productos claros, confiables y bien resueltos.",
     "availabilityLabel": "Disponible para trabajar",
     "focus": [
@@ -25,24 +25,34 @@
     "currentlyLearning": [
       "Cloud architecture",
       "Microservices",
-      "DevOps",
-      "Tauri"
+      "DevOps"
     ],
     "askMeAbout": [
+      "Go",
+      "Rust",
+      "Tauri",
+      ".NET",
       "React",
-      "Vite",
       "TypeScript",
       "Next.js",
       "Flutter",
       "NestJS",
-      ".NET",
-      "Go",
       "MCP"
     ],
     "funFact": "Code is like humor. When you have to explain it, it's bad.",
     "portfolioUrl": "https://about.r0lm0.dev",
     "phone": "+505 75096841",
-    "whatsappUrl": "https://wa.me/50575096841"
+    "whatsappUrl": "https://wa.me/50575096841",
+    "knowsAbout": [
+      ".NET",
+      "Go",
+      "Rust",
+      "Tauri",
+      "Flutter",
+      "Next.js",
+      "NestJS",
+      "PostgreSQL"
+    ]
   },
   "navigation": [
     {
@@ -200,6 +210,60 @@
       "repo": "https://github.com/R0LM0/consulting-report"
     },
     {
+      "title": "Kiro Music",
+      "period": "2026",
+      "description": "Reproductor de música de escritorio ligero y personalizable, hecho con Tauri v2: busca y reproduce audio de YouTube, letras sincronizadas con traducción y visualizador de ondas en tiempo real.",
+      "outcome": "Construí el visualizador sobre el audio real con Web Audio API (FFT), ventana transparente, temas personalizables y actualizaciones firmadas con el updater de Tauri.",
+      "stack": [
+        "Tauri 2",
+        "Rust",
+        "TypeScript",
+        "Web Audio API"
+      ],
+      "image": "/images/projects/kiro-music-preview.png",
+      "imageAlt": "Captura de Kiro Music con visualizador de ondas y playlists"
+    },
+    {
+      "title": "KiroDraw",
+      "period": "2026",
+      "description": "App de dibujo animado: trazos a mano alzada que se mantienen vivos con un leve hervido, con pinceles, capas, imágenes y exportación a PNG, GIF y WebM.",
+      "outcome": "Implementé un motor de Canvas 2D propio (loop, render, viewport, input) empaquetado como app de escritorio con Tauri.",
+      "stack": [
+        "Tauri",
+        "React",
+        "TypeScript",
+        "Canvas 2D"
+      ],
+      "image": "/images/projects/kirodraw-preview.png",
+      "imageAlt": "Captura de KiroDraw"
+    },
+    {
+      "title": "API de encuestas de campo",
+      "period": "2026",
+      "description": "API REST en Go para una app Flutter de encuestas WASH offline-first, con sincronización, control de acceso por roles y documentación OpenAPI.",
+      "outcome": "Migré el backend de Node/Express a Go con arquitectura hexagonal, pgx + sqlc sobre PostgreSQL/PostGIS y JWT, y lo tengo en uso en producción.",
+      "stack": [
+        "Go",
+        "PostgreSQL",
+        "PostGIS",
+        "sqlc",
+        "Flutter"
+      ],
+      "image": "/images/projects/project-apigecom.svg",
+      "imageAlt": "Ilustración de la API de encuestas de campo en Go"
+    },
+    {
+      "title": "Svalka",
+      "period": "2026",
+      "description": "App de escritorio para Windows 11 que analiza el uso de disco y ayuda a limpiarlo. En desarrollo.",
+      "stack": [
+        "Rust",
+        "Windows API"
+      ],
+      "image": "/images/projects/project-svalka.svg",
+      "imageAlt": "Ilustración de Svalka, analizador de uso de disco para Windows 11"
+    },
+    {
       "title": "SOMM",
       "period": "2026",
       "description": "Servidor MCP que recomienda el mejor modelo de IA por rol de agente según las suscripciones reales del usuario, cruzando benchmarks y precios de OpenRouter con OpenCode Go/Zen.",
@@ -335,8 +399,8 @@
       "title": "Backend open source",
       "description": "Servicios con NestJS y Go sobre PostgreSQL para productos flexibles y abiertos, con despliegue y soporte técnico ordenado.",
       "items": [
-        "NestJS",
         "Go",
+        "NestJS",
         "PostgreSQL",
         "Docker",
         "Cloudflare",
@@ -344,6 +408,19 @@
         "CI/CD",
         "WebSockets",
         "REST APIs"
+      ]
+    },
+    {
+      "title": "Desktop & sistemas",
+      "description": "Apps de escritorio con Tauri y Rust, y APIs en Go con arquitectura hexagonal, empaquetadas como sidecar para productos reales.",
+      "items": [
+        "Tauri 2",
+        "Rust",
+        "Go",
+        "Hexagonal architecture",
+        "PostgreSQL",
+        "Sidecar",
+        "Updater firmado"
       ]
     },
     {
