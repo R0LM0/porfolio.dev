@@ -2,7 +2,7 @@
 
 ## Headline
 
-`Lenin Osorio | Full-Stack Engineer | Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter — de APIs a productos completos`
+`Lenin Osorio | Full-Stack Engineer | Full-Stack Engineer: .NET, Go, Rust/Tauri, Next.js/NestJS y Flutter — de APIs a productos completos`
 
 ## About
 
@@ -14,7 +14,7 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 - Full-Stack Engineer
 - Ubicación: Managua, Nicaragua
 - Email: rolmo33@yahoo.es
-- Portfolio: https://r0lm0.dev
+- Portfolio: https://about.r0lm0.dev
 - GitHub: https://github.com/R0LM0
 
 ## Experience
@@ -39,15 +39,17 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 
 ## Skills to highlight
 
+- Go
+- Rust
+- Tauri
+- .NET
 - React
-- Vite
 - TypeScript
 - Next.js
 - Flutter
 - NestJS
-- .NET
-- Go
 - MCP
+- Vite
 - Astro
 - Tailwind CSS
 - HTML
@@ -68,6 +70,10 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 - Git
 - CI/CD
 - WebSockets
+- Tauri 2
+- Hexagonal architecture
+- Sidecar
+- Updater firmado
 - Claude Code
 - OpenCode
 - Kimi Code
@@ -76,7 +82,7 @@ Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend;
 
 ## Suggested links
 
-- Portfolio: https://r0lm0.dev
+- Portfolio: https://about.r0lm0.dev
 - GitHub: https://github.com/R0LM0
 - Email: mailto:rolmo33@yahoo.es
 - LinkedIn: https://www.linkedin.com/in/lenin-gilberto-osorio-martinez-680481324/

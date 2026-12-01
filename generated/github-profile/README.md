@@ -4,11 +4,11 @@
 </div>
 
 <h1 align="center">Hola, soy r0lm0</h1>
-<p align="center"><strong>Full-Stack Engineer: .NET, Next.js/NestJS, Go y Flutter — de APIs a productos completos</strong></p>
+<p align="center"><strong>Full-Stack Engineer: .NET, Go, Rust/Tauri, Next.js/NestJS y Flutter — de APIs a productos completos</strong></p>
 <p align="center">Full-Stack Engineer con foco en React, Vite, TypeScript y Next.js para frontend; .NET + SQL Server para backend enterprise; NestJS, Go y PostgreSQL para backend open source; y Flutter para mobile. Construyo mi propio tooling para agentes de IA — servidores MCP en Go y memoria persistente — y trabajo con Claude Code, OpenCode y Pi.</p>
 
 <div align="center">
-  <a href="https://r0lm0.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio badge" /></a>
+  <a href="https://about.r0lm0.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio badge" /></a>
 <a href="https://www.linkedin.com/in/lenin-gilberto-osorio-martinez-680481324/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn badge" /></a>
 <a href="https://github.com/R0LM0"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub badge" /></a>
 <a href="mailto:rolmo33@yahoo.es"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email badge" /></a>
@@ -27,7 +27,7 @@
     </td>
     <td width="44%" valign="top">
       <strong>Ahora mismo</strong><br /><br />
-      <strong>Enfoque:</strong> Frontend architecture · Product-oriented engineering · Enterprise applications · API design<br /><br /><strong>Aprendiendo:</strong> Cloud architecture · Microservices · DevOps · Tauri<br /><br /><strong>Preguntame sobre:</strong> React · Vite · TypeScript · Next.js · Flutter · NestJS · .NET · Go · MCP
+      <strong>Enfoque:</strong> Frontend architecture · Product-oriented engineering · Enterprise applications · API design<br /><br /><strong>Aprendiendo:</strong> Cloud architecture · Microservices · DevOps<br /><br /><strong>Preguntame sobre:</strong> Go · Rust · Tauri · .NET · React · TypeScript · Next.js · Flutter · NestJS · MCP
     </td>
   </tr>
 </table>
@@ -58,9 +58,14 @@ Sistemas con .NET y SQL Server para entornos institucionales y licenciados, con 
 ### Backend open source
 Servicios con NestJS y Go sobre PostgreSQL para productos flexibles y abiertos, con despliegue y soporte técnico ordenado.
 
-<img src="https://skillicons.dev/icons?i=nestjs,go,postgres,docker,cloudflare,git,githubactions,postman&theme=dark" alt="Backend open source icons" />
+<img src="https://skillicons.dev/icons?i=go,nestjs,postgres,docker,cloudflare,git,githubactions,postman&theme=dark" alt="Backend open source icons" />
 
-`NestJS` `Go` `PostgreSQL` `Docker` `Cloudflare` `Git` `CI/CD` `WebSockets` `REST APIs`
+`Go` `NestJS` `PostgreSQL` `Docker` `Cloudflare` `Git` `CI/CD` `WebSockets` `REST APIs`
+
+### Desktop & sistemas
+Apps de escritorio con Tauri y Rust, y APIs en Go con arquitectura hexagonal, empaquetadas como sidecar para productos reales.
+
+`Tauri 2` `Rust` `Go` `Hexagonal architecture` `PostgreSQL` `Sidecar` `Updater firmado`
 
 ### AI & Dev tooling
 Construyo el tooling que uso: servidores MCP propios en Go, memoria persistente para agentes y un flujo de desarrollo asistido por IA con criterio técnico sobre cada decisión.
@@ -112,10 +117,10 @@ Construyo el tooling que uso: servidores MCP propios en Go, memoria persistente 
 
 ## Contacto
 
-- **Portfolio:** https://r0lm0.dev
+- **Portfolio:** https://about.r0lm0.dev
 - **LinkedIn:** https://www.linkedin.com/in/lenin-gilberto-osorio-martinez-680481324/
 - **GitHub:** https://github.com/R0LM0
 - **Email:** rolmo33@yahoo.es
-- **CV:** https://r0lm0.dev/cv
+- **CV:** https://about.r0lm0.dev/cv
 
 > Code is like humor. When you have to explain it, it's bad.
