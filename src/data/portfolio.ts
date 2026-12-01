@@ -103,9 +103,9 @@ export const experience: ExperienceItem[] = data.experience;
 const lavka: ProjectItem = {
 	title: "Lavka",
 	period: "2025",
-	description: "Sistema para pulperías y distribuidoras, app de escritorio.",
+	description: "Sistema POS e inventario para pulperías y distribuidoras: app de escritorio con Tauri 2 y React, API local en Go (arquitectura hexagonal) y PostgreSQL.",
 	outcome: "Producto propio del estudio: diseño, desarrollo y mantenimiento continuo.",
-	stack: ["App de escritorio"],
+	stack: ["Tauri 2", "Rust", "Go", "React", "PostgreSQL"],
 	href: LAVKA_URL,
 	image: "/images/projects/lavka-preview.png",
 	imageAlt: "Vista de Lavka, sistema para pulperías y distribuidoras",
